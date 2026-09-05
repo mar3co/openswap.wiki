@@ -45,6 +45,8 @@ Defaults:
 
 A candidate must itself sit **below** the threshold (never land somewhere that would fire again next tick). Two accounts hovering at the line will not ping-pong.
 
+A manual pick from the extra (clicking a card, Rotate, or Best) starts that same cooldown. consume-first will not undo your pick for five minutes. An account at 100% still fails over immediately.
+
 ## Per-model weekly limits
 
 By default only the account-wide 5h / 7d windows drive switching. If you burn a model’s weekly limit first (for example Fable):

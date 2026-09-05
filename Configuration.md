@@ -28,7 +28,7 @@ Flags on `cswap auto` override `settings.json` for that process.
 | `autoswitch.threshold` | 90 | Binding 5h/7d percent that triggers a look for a better account |
 | `autoswitch.strategy` | `best` | `best` or `consume-first` (soonest weekly reset) |
 | `autoswitch.intervalSeconds` | 60 | CLI `cswap auto` poll interval |
-| `autoswitch.cooldownSeconds` | 300 | Minimum gap between proactive switches |
+| `autoswitch.cooldownSeconds` | 300 | Minimum gap between proactive switches (a card click in the extra starts this clock too) |
 | `autoswitch.hysteresisPct` | 10 | Target must beat the active account by this many percent |
 | `autoswitch.model` | (unset) | `Fable`, `Fable,Opus`, or `all` |
 | `autoswitch.includeApiKeyAccounts` | false | Allow rotating onto `sk-ant-api…` slots |

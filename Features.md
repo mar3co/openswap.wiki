@@ -23,8 +23,9 @@ Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-swit
 
 | Feature | Where | Notes |
 | --- | --- | --- |
-| Usage popover | Click the extra | Bars, percent, time until reset |
-| Click a card to switch | Popover | Rotate / best / auto in the footer |
+| Usage popover | Click the extra | Bars, percent, time until reset. Stays while you look; closes ~12s after the pointer leaves |
+| Click a card to switch | Popover | First click counts. Starts the auto-switch cooldown so the engine does not snap back |
+| Auto-switch control | Top-right of the popover | More keeps the box open |
 | Dark Mode | System Settings → Appearance | Popover, not the menu bar wallpaper tint |
 | Compact title | Asterisk off (default) | No empty gap on the left of the extra |
 | Optional `✻` | More → Advanced | Off by default |

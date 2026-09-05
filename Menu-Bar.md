@@ -26,7 +26,14 @@ launchctl kickstart -k "gui/$(id -u)/com.cswap.menubar"
 
 ## Popover
 
-Click the extra. Each account is a card with 5-hour, 7-day, and per-model (Fable, …) rows: bar, percent, time until reset. Click a card to switch. Footer actions: rotate, best, auto-switch toggle, More…
+Click the extra. Each account is a card with 5-hour, 7-day, and per-model (Fable, …) rows: bar, percent, time until reset.
+
+- Click a card to switch. A real switch shows a notification and closes the popover. Clicking the account you are already on just closes it.
+- **Auto-switch** is the switch in the top-right.
+- Rotate and Best stay in the popover. **More** opens the overflow menu on top of the box (it does not dismiss it).
+- The popover stays while you are looking at it (pointer on the extra or the box). After the pointer leaves, it closes in about 12 seconds. A click outside closes it immediately.
+
+If Auto-switch is on, picking a card starts the usual 5-minute cooldown so the engine does not immediately switch you back (especially on consume-first). An account that is actually at its limit can still be moved off. See [Auto-switch](Auto-Switch).
 
 The popover follows **System Settings → Appearance** (Light, Dark, or Auto). It does not follow the menu bar’s wallpaper tint.
 
