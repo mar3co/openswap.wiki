@@ -26,7 +26,7 @@ Flags on `cswap auto` override `settings.json` for that process.
 | Key | Default | Notes |
 | --- | --- | --- |
 | `autoswitch.threshold` | 90 | Binding 5h/7d percent that triggers a look for a better account |
-| `autoswitch.strategy` | `best` | `best` or `consume-first` (soonest weekly reset) |
+| `autoswitch.strategy` | `best` | `best`, `consume-first` (soonest weekly reset), or `soonest-5h` (soonest 5-hour reset) |
 | `autoswitch.intervalSeconds` | 60 | CLI `cswap auto` poll interval |
 | `autoswitch.cooldownSeconds` | 300 | Minimum gap between proactive switches (a card click in the extra starts this clock too) |
 | `autoswitch.hysteresisPct` | 10 | Target must beat the active account by this many percent |
@@ -46,7 +46,7 @@ cswap config set ui.theme dark
 
 ## Extra display (`menubar_settings.json`)
 
-Changed from More → Settings (and Advanced):
+Changed from Settings in the popover (and Advanced):
 
 - Account name in the title
 - Title percentages (`off` / 5h / 7d / both)

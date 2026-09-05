@@ -13,22 +13,23 @@ cswap auto --dry-run
 cswap auto --strategy consume-first
 ```
 
-From the extra: More → Settings → **Auto-switch accounts**.
+From the extra: Settings → **Auto-switch accounts**.
 
 A LaunchAgent extra with auto-switch on is the usual “leave it running” setup on macOS. You do not also need a `cswap auto` terminal.
 
 ## Strategies
 
-Set with `cswap auto --strategy …`, `cswap config set autoswitch.strategy …`, or More → Settings → Auto-switch strategy.
+Set with `cswap auto --strategy …`, `cswap config set autoswitch.strategy …`, or Settings → Auto-switch strategy.
 
 | Strategy | When it moves | Who it picks |
 | --- | --- | --- |
 | **best** (default) | Active account’s binding 5h or 7d window reaches the threshold (90%) | Most remaining quota |
 | **consume-first** | Proactive, even below the threshold | Soonest **weekly** (`7d`) reset, with room to spare |
+| **soonest-5h** | Proactive, even below the threshold | Soonest **5-hour** session reset, with room to spare |
 
-`consume-first` is use-it-or-lose-it. Weekly windows do not recycle as fast as the 5-hour session, so the engine ranks by the **7-day** reset, not the 5-hour countdown you might see in the popover.
+`consume-first` is use-it-or-lose-it on the week. Weekly windows do not recycle as fast as the 5-hour session, so that strategy ranks by the **7-day** reset, not the 5-hour countdown you might see in the popover. If you actually want the account whose **session** resets soonest (Ads Online in 4 hours), pick **soonest-5h**.
 
-Example: personal resets its week in 3 days, Ads Online in 2 hours. `best` stays on personal until it is ~90% used. `consume-first` prefers Ads Online so that weekly quota is spent before it expires.
+The popover shows a one-line hold reason when a consume strategy is on: why it is staying on the current account, or which account it would pick.
 
 The popover’s “2 hours” on a 7d / Fable row is that weekly clock. The 5h row is the session window.
 

@@ -26,11 +26,11 @@ launchctl kickstart -k "gui/$(id -u)/com.cswap.menubar"
 
 ## Popover
 
-Click the extra. Each account is a card with 5-hour, 7-day, and per-model (Fable, …) rows: bar, percent, time until reset.
+Click the extra. Each account is a card with 5-hour, 7-day, and per-model (Fable, …) rows: bar, percent, time until reset. The title is the alias, or the org name (`personal` when there is no org). The email is the subtitle, so two orgs that share an address stay distinct.
 
-- Click a card to switch. A real switch shows a notification and closes the popover. Clicking the account you are already on just closes it.
-- **Auto-switch** is the switch in the top-right.
-- Rotate and Best stay in the popover. **More** opens the overflow menu on top of the box (it does not dismiss it).
+- Click a card to switch. A real switch shows a notification and closes the popover. Clicking the account you are already on just closes it. The restart-Claude-Code sentence appears only when Claude Code (or an IDE lock) is actually running.
+- **Auto-switch** is the switch in the top-right. Consume-first / soonest-5h show a one-line hold reason under the header (why it is staying, or which account it would pick).
+- Rotate and Best stay in the popover. **Settings** opens a page in the same box. **More** is overflow only (Add, disable, remove, history, quit). Neither dismisses the popover.
 - The popover stays while you are looking at it (pointer on the extra or the box). After the pointer leaves, it closes in about 12 seconds. A click outside closes it immediately.
 
 If Auto-switch is on, picking a card starts the usual 5-minute cooldown so the engine does not immediately switch you back (especially on consume-first). An account that is actually at its limit can still be moved off. See [Auto-switch](Auto-Switch).
@@ -39,24 +39,24 @@ The popover follows **System Settings → Appearance** (Light, Dark, or Auto). I
 
 ## Title
 
-More → Settings:
+Settings (in the popover):
 
 | Setting | Default | Effect |
 | --- | --- | --- |
-| Show account name in menu bar | on | Alias or email local-part |
+| Show account name in menu bar | on | Alias, org name, or email local-part |
 | Title percentage | both | `off` / 5h / 7d / both |
 | Show model limits in title | off | e.g. `Fable 10%` |
 | Refresh interval | 60s (service often 5 min) | How often usage is fetched |
 
-With the asterisk **off** (default), the extra shrinks to the title so you do not get a blank gap on the left. Turn the asterisk on under More → Advanced → Show asterisk in menu bar if you want the `✻` prefix.
+With the asterisk **off** (default), the extra shrinks to the title so you do not get a blank gap on the left. Turn the asterisk on under Settings → Advanced → Show asterisk in menu bar if you want the `✻` prefix.
 
 ## Auto-switch from the extra
 
-More → Settings:
+Settings (in the popover):
 
 - **Auto-switch accounts**: run the engine in the extra (no extra `cswap auto` terminal).
 - **Auto-switch threshold**: 80 / 90 / 95 / 98%.
-- **Auto-switch strategy**: Most quota left (`best`) or Soonest weekly reset (`consume-first`).
+- **Auto-switch strategy**: Most quota left (`best`), Soonest weekly reset (`consume-first`), or Soonest 5-hour reset (`soonest-5h`).
 
 Policy lives in `settings.json` and is shared with the CLI. The on/off toggle lives in `menubar_settings.json`. See [Auto-switch](Auto-Switch).
 
