@@ -6,9 +6,9 @@ This is a **start** time, not “subtract 5 hours from 9:00.” If you care abou
 
 ## Turn it on
 
-Settings → **Start 5-hour window** → Enabled, then Change… for the time.
+Settings → **Start 5-hour window** → Enabled, then pick the time from the menu.
 
-Default time is 7:00 AM local. It will not fire before that clock on the day you enable it.
+Default time is 7:00 AM local. Choices are on the hour. It will not fire before that clock on the day you enable it.
 
 ## What it does
 
