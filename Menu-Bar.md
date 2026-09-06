@@ -45,7 +45,7 @@ Settings (in the popover):
 | --- | --- | --- |
 | Show account name in menu bar | on | Alias, org name, or email local-part |
 | Title percentage | both | `off` / 5h / 7d / both |
-| Show model limits in title | off | e.g. `Fable 10%` |
+| Show model limits in title | off | e.g. `Fable 10%`. Only shown when title percentage is not off. |
 | Refresh interval | 60s (service often 5 min) | How often usage is fetched |
 
 With the asterisk **off** (default), the extra shrinks to the title so you do not get a blank gap on the left. Turn the asterisk on under Settings → Advanced → Show asterisk in menu bar if you want the `✻` prefix.
