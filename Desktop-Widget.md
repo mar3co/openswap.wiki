@@ -2,7 +2,7 @@
 
 A WidgetKit widget for Notification Center and the Desktop. Small: the active account. Medium: up to three accounts. Large: up to six.
 
-Python cannot host WidgetKit, so cswap ships a small signed host app (`cswap Widget.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/cswap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). Disabled accounts are not tappable.
+Python cannot host WidgetKit, so cswap ships a small signed host app (`cswap Widget.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/cswap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). A signed-out card is repaired the same way as in the extra, not switched onto a dead backup. Disabled accounts are not tappable.
 
 ## Requirements
 

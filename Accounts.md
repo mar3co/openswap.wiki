@@ -10,7 +10,7 @@ cswap add --slot 3            # prompts before overwrite
 cswap add --alias work
 ```
 
-If a token has expired, log back into Claude Code with that account and run `cswap add` again. It updates the stored credentials instead of creating a duplicate.
+If a token has expired, the extra card says **Signed out**. Click that card: it opens Claude login when needed, and only captures when the live login is that same account (email and org). Or log in with Claude Code yourself, then **More → Refresh current credentials** / `cswap add`. That updates the stored credentials instead of creating a duplicate.
 
 ### From a setup-token or API key
 
