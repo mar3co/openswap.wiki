@@ -29,4 +29,4 @@ You get a notification with how many windows started, and which accounts failed.
 
 ## Off by default
 
-Kickoff is extra-only (`menubar_settings.json`). There is no `cswap kickoff` CLI command.
+Kickoff is extra-only (`menubar_settings.json`). There is no `openswap kickoff` CLI command.

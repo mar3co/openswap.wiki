@@ -1,27 +1,27 @@
 # Menu bar (macOS)
 
-The extra is a small title in the macOS menu bar. Click it for a popover with usage bars. It can run the same auto-switch engine as `cswap auto`, show notifications, and fire the [5-hour kickoff](Five-Hour-Kickoff).
+The extra is a small title in the macOS menu bar. Click it for a popover with usage bars. It can run the same auto-switch engine as `openswap auto`, show notifications, and fire the [5-hour kickoff](Five-Hour-Kickoff).
 
 ## Install and keep it running
 
 ```bash
 uv tool install --editable '.[menubar]'   # from this clone
-cswap menubar --install-service           # now, and at every login
-cswap menubar --service-status
-cswap menubar --uninstall-service
+openswap menubar --install-service           # now, and at every login
+openswap menubar --service-status
+openswap menubar --uninstall-service
 ```
 
-`cswap menubar` without `--install-service` runs in the foreground and dies with that terminal.
+`openswap menubar` without `--install-service` runs in the foreground and dies with that terminal.
 
-The agent is `~/Library/LaunchAgents/com.cswap.menubar.plist`. Logs:
+The agent is `~/Library/LaunchAgents/com.opensoft.openswap.menubar.plist`. Logs:
 
-- `~/Library/Logs/com.cswap.menubar.log`
-- `~/Library/Logs/com.cswap.menubar.err`
+- `~/Library/Logs/com.opensoft.openswap.menubar.log`
+- `~/Library/Logs/com.opensoft.openswap.menubar.err`
 
-After `cswap upgrade` or a `git pull` on an editable install, restart it:
+After `openswap upgrade` or a `git pull` on an editable install, restart it:
 
 ```bash
-launchctl kickstart -k "gui/$(id -u)/com.cswap.menubar"
+launchctl kickstart -k "gui/$(id -u)/com.opensoft.openswap.menubar"
 ```
 
 ## Popover
@@ -56,7 +56,7 @@ With the asterisk **off** (default), the extra shrinks to the title so you do no
 
 Settings (in the popover):
 
-- **Auto-switch accounts**: run the engine in the extra (no extra `cswap auto` terminal).
+- **Auto-switch accounts**: run the engine in the extra (no extra `openswap auto` terminal).
 - **Auto-switch threshold** and **strategy**: only while auto-switch is on. Threshold is 80 / 90 / 95 / 98%. Strategy is Most quota left (`best`), Soonest weekly reset (`consume-first`), or Soonest 5-hour reset (`soonest-5h`).
 
 Policy lives in `settings.json` and is shared with the CLI. The on/off toggle lives in `menubar_settings.json`. See [Auto-switch](Auto-Switch).
@@ -67,7 +67,7 @@ Switches, quarantines, all-accounts-exhausted, and kickoff results show as macOS
 
 ## Place it next to Claude’s extra
 
-macOS has no API to pin an extra next to another app. Cmd-drag the extra where you want it. The position is remembered (`com.cswap.menubar`).
+macOS has no API to pin an extra next to another app. Cmd-drag the extra where you want it. The position is remembered (`com.opensoft.openswap.menubar`).
 
 ## Dark Mode
 

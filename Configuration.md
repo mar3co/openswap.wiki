@@ -7,19 +7,19 @@ Two JSON files in the backup directory. You rarely need to edit them by hand.
 | `settings.json` | CLI, TUI, extra | `autoswitch.*` and `ui.theme` |
 | `menubar_settings.json` | Extra only | Title, refresh, auto on/off, kickoff, asterisk |
 
-Backup directory: `~/.claude-swap-backup/` on macOS and Windows. On Linux/WSL: `${XDG_DATA_HOME:-~/.local/share}/claude-swap/`.
+Backup directory: `~/.claude-swap-backup/` on macOS and Windows. On Linux/WSL: `${XDG_DATA_HOME:-~/.local/share}/openswap/`.
 
 ```bash
-cswap config                 # effective values (`(default)` = not set)
-cswap config get autoswitch.threshold
-cswap config set autoswitch.threshold 80
-cswap config set autoswitch.strategy consume-first
-cswap config unset autoswitch.threshold
-cswap config path
-cswap config --help          # every key, range, default
+openswap config                 # effective values (`(default)` = not set)
+openswap config get autoswitch.threshold
+openswap config set autoswitch.threshold 80
+openswap config set autoswitch.strategy consume-first
+openswap config unset autoswitch.threshold
+openswap config path
+openswap config --help          # every key, range, default
 ```
 
-Flags on `cswap auto` override `settings.json` for that process.
+Flags on `openswap auto` override `settings.json` for that process.
 
 ## `autoswitch.*`
 
@@ -27,7 +27,7 @@ Flags on `cswap auto` override `settings.json` for that process.
 | --- | --- | --- |
 | `autoswitch.threshold` | 90 | Binding 5h/7d percent that triggers a look for a better account |
 | `autoswitch.strategy` | `best` | `best`, `consume-first` (soonest weekly reset), or `soonest-5h` (soonest 5-hour reset) |
-| `autoswitch.intervalSeconds` | 60 | CLI `cswap auto` poll interval |
+| `autoswitch.intervalSeconds` | 60 | CLI `openswap auto` poll interval |
 | `autoswitch.cooldownSeconds` | 300 | Minimum gap between proactive switches (a card click in the extra starts this clock too) |
 | `autoswitch.hysteresisPct` | 10 | Target must beat the active account by this many percent |
 | `autoswitch.model` | (unset) | `Fable`, `Fable,Opus`, or `all` |
@@ -41,7 +41,7 @@ See [Auto-switch](Auto-Switch).
 `dark`, `light`, or `auto` (follow the terminal). This is the TUI/CLI theme, not the extra’s Dark Mode (the extra follows System Settings → Appearance).
 
 ```bash
-cswap config set ui.theme dark
+openswap config set ui.theme dark
 ```
 
 ## Extra display (`menubar_settings.json`)
@@ -62,8 +62,8 @@ Changed from Settings in the popover (and Advanced):
 | --- | --- |
 | `autoswitch_state.json` | Last switch, cooldown, quarantines; delete to reset |
 | `sequence.json` | Slot order |
-| `claude-swap.log` | Switch history (More → Switch history) |
-| `sessions/` | Session-mode profiles (`cswap run`) |
+| `openswap.log` | Switch history (More → Switch history) |
+| `sessions/` | Session-mode profiles (`openswap run`) |
 | `credentials/` | File-based credentials on Linux/Windows |
 
 macOS credentials live in the Keychain, not in that folder.

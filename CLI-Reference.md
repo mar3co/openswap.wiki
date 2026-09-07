@@ -1,67 +1,67 @@
 # CLI reference
 
 ```text
-cswap list                       list managed accounts
-cswap status                     show current account
-cswap switch                     rotate to the next account
-cswap switch <num|email|alias>   switch to a specific account
-cswap add                        add the current account
-cswap add-token [TOKEN|-]        register a setup-token or API key
-cswap remove <num|email>         remove an account
-cswap disable <num|email>        hold an account out of auto-rotation
-cswap enable <num|email>         return a disabled account to rotation
-cswap run <num|email> [-- ...]   run as an account, this terminal only
-cswap run                        run the current dir's mapped account
-cswap map <num|email> [path]     map a directory to an account
-cswap map                        list directory mappings
-cswap unmap [path]               remove a directory mapping
-cswap alias <num|email> <name>   set a short alias
-cswap alias <num|email> --unset  remove an alias
-cswap alias                      list aliases
-cswap swap <a> <b>               exchange two slots
-cswap move <a> <slot>            assign an account to a slot
-cswap auto                       auto-switch near rate limits
-cswap config [set KEY VALUE]     show or change settings
-cswap unclaimed [--purge ID]     list or drop stashed credentials
-cswap export <path>              export accounts
-cswap import <path>              import accounts
-cswap tui                        interactive dashboard (also: bare cswap)
-cswap watch                      dashboard, live watch page
-cswap menubar                    macOS extra (foreground)
-cswap menubar --install-service  keep the extra running via launchd
-cswap widget --install           macOS Desktop / Notification Center widget
-cswap upgrade                    self-upgrade
-cswap purge                      remove all claude-swap data
-cswap help
+openswap list                       list managed accounts
+openswap status                     show current account
+openswap switch                     rotate to the next account
+openswap switch <num|email|alias>   switch to a specific account
+openswap add                        add the current account
+openswap add-token [TOKEN|-]        register a setup-token or API key
+openswap remove <num|email>         remove an account
+openswap disable <num|email>        hold an account out of auto-rotation
+openswap enable <num|email>         return a disabled account to rotation
+openswap run <num|email> [-- ...]   run as an account, this terminal only
+openswap run                        run the current dir's mapped account
+openswap map <num|email> [path]     map a directory to an account
+openswap map                        list directory mappings
+openswap unmap [path]               remove a directory mapping
+openswap alias <num|email> <name>   set a short alias
+openswap alias <num|email> --unset  remove an alias
+openswap alias                      list aliases
+openswap swap <a> <b>               exchange two slots
+openswap move <a> <slot>            assign an account to a slot
+openswap auto                       auto-switch near rate limits
+openswap config [set KEY VALUE]     show or change settings
+openswap unclaimed [--purge ID]     list or drop stashed credentials
+openswap export <path>              export accounts
+openswap import <path>              import accounts
+openswap tui                        interactive dashboard (also: bare openswap)
+openswap watch                      dashboard, live watch page
+openswap menubar                    macOS extra (foreground)
+openswap menubar --install-service  keep the extra running via launchd
+openswap widget --install           macOS Desktop / Notification Center widget
+openswap upgrade                    self-upgrade
+openswap purge                      remove all openswap data
+openswap help
 ```
 
 Aliases: `ls` = `list`, `rm` = `remove`, `update` = `upgrade`.
 
-Original flag spellings (`cswap --switch`, `cswap --list`, …) still work.
+Original flag spellings (`openswap --switch`, `openswap --list`, …) still work.
 
 ## Useful flags
 
 ```bash
-cswap switch --strategy best
-cswap switch --strategy next-available
-cswap list --token-status
-cswap list --json
-cswap add --slot 3
-cswap add --alias work
-cswap add-token sk-ant-oat01-... --email you@example.com
-cswap run 2 -- --resume
-cswap auto --once --json
-cswap auto --strategy consume-first
-cswap auto --model Fable
-cswap config set autoswitch.threshold 80
-cswap menubar --service-status
-cswap widget --status
-cswap widget --uninstall
+openswap switch --strategy best
+openswap switch --strategy next-available
+openswap list --token-status
+openswap list --json
+openswap add --slot 3
+openswap add --alias work
+openswap add-token sk-ant-oat01-... --email you@example.com
+openswap run 2 -- --resume
+openswap auto --once --json
+openswap auto --strategy consume-first
+openswap auto --model Fable
+openswap config set autoswitch.threshold 80
+openswap menubar --service-status
+openswap widget --status
+openswap widget --uninstall
 ```
 
 ## JSON
 
-`list`, `status`, and `switch` take `--json` (one object on stdout; notices on stderr). `cswap auto --json` is an event stream.
+`list`, `status`, and `switch` take `--json` (one object on stdout; notices on stderr). `openswap auto --json` is an event stream.
 
 ```json
 {

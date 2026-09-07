@@ -1,4 +1,4 @@
-**Using cswap**
+**Using OpenSwap**
 - [Home](Home)
 - [Features](Features)
 - [Getting started](Getting-Started)

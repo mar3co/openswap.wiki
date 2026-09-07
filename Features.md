@@ -1,20 +1,20 @@
 # Features
 
-Everything this fork adds on top of [upstream claude-swap](https://github.com/realiti4/claude-swap), plus the core CLI you already get.
+Everything this fork adds on top of [upstream openswap](https://github.com/realiti4/openswap), plus the core CLI you already get.
 
 ## Core (CLI and TUI)
 
 | Feature | Where | Notes |
 | --- | --- | --- |
-| Save and switch Claude Code logins | `cswap add`, `cswap switch` | Does not log you out |
-| 5-hour and 7-day usage | `cswap list`, TUI, extra, widget | Same numbers everywhere |
-| Per-model weekly limits (Fable, …) | `cswap list`, popover, title option | Fold into auto-switch with `autoswitch.model` |
-| Auto-rotate near a limit | `cswap auto`, extra Settings | Shared engine and `settings.json` |
+| Save and switch Claude Code logins | `openswap add`, `openswap switch` | Does not log you out |
+| 5-hour and 7-day usage | `openswap list`, TUI, extra, widget | Same numbers everywhere |
+| Per-model weekly limits (Fable, …) | `openswap list`, popover, title option | Fold into auto-switch with `autoswitch.model` |
+| Auto-rotate near a limit | `openswap auto`, extra Settings | Shared engine and `settings.json` |
 | **best** strategy | default | Stay until ~90%, then most quota left |
-| **consume-first** strategy | Settings or `cswap config` | Soonest **weekly** reset (use-it-or-lose-it) |
-| **soonest-5h** strategy | Settings or `cswap config` | Soonest **5-hour** session reset |
-| Parallel accounts | `cswap run` | This terminal only |
-| Directory maps | `cswap map` | Bare `cswap run` in a repo picks the account |
+| **consume-first** strategy | Settings or `openswap config` | Soonest **weekly** reset (use-it-or-lose-it) |
+| **soonest-5h** strategy | Settings or `openswap config` | Soonest **5-hour** session reset |
+| Parallel accounts | `openswap run` | This terminal only |
+| Directory maps | `openswap map` | Bare `openswap run` in a repo picks the account |
 | Aliases, disable, export/import | CLI and extra More menu | Disable keeps the login, skips rotation |
 | JSON for scripts | `--json` | `auto --json` is an event stream |
 
@@ -32,11 +32,11 @@ Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-swit
 | Compact title | Asterisk off (default) | No empty gap on the left of the extra |
 | Optional `✻` | Settings → Advanced | Off by default |
 | Title: name, 5h, 7d, Fable | Settings | |
-| Auto-switch from the extra | Settings | Same engine as `cswap auto` |
+| Auto-switch from the extra | Settings | Same engine as `openswap auto` |
 | Strategy picker | Settings | best / consume-first / soonest-5h |
 | Notifications | System | Switch, quarantine, exhausted, kickoff |
-| Remember position | Cmd-drag | Autosave name `com.cswap.menubar` |
-| Start at login | `cswap menubar --install-service` | launchd, no `.app` |
+| Remember position | Cmd-drag | Autosave name `com.opensoft.openswap.menubar` |
+| Start at login | `openswap menubar --install-service` | launchd, no `.app` |
 
 Guide: [Menu bar](Menu-Bar)
 
@@ -51,7 +51,7 @@ Guide: [Menu bar](Menu-Bar)
 | Tap to switch | Widget | Extra must be running; same cooldown as a card click |
 | Live countdown | WidgetKit timeline | Extra writes a snapshot JSON |
 | Dark Mode | System appearance / wallpaper | Dynamic colors |
-| Signed host + appex | `cswap widget --install` | Needs this git checkout and Xcode |
+| Signed host + appex | `openswap widget --install` | Needs this git checkout and Xcode |
 
 Guide: [Desktop widget](Desktop-Widget)
 
@@ -68,5 +68,5 @@ The time you set is the **start**, not “9:00 minus 5 hours.” Guide: [5-hour 
 ## Not in this fork (yet)
 
 - Placing the extra next to Claude’s extra automatically (Cmd-drag it)
-- Placing the widget automatically (Edit Widgets → cswap)
-- A `cswap kickoff` CLI command (kickoff is extra-only)
+- Placing the widget automatically (Edit Widgets → openswap)
+- A `openswap kickoff` CLI command (kickoff is extra-only)

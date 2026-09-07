@@ -1,25 +1,25 @@
 # Auto-switch
 
-cswap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`cswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings.
+openswap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings.
 
 ## Turn it on
 
 ```bash
-cswap auto                          # foreground, polls every 60s
-cswap auto --threshold 80
-cswap auto --model Fable            # also honor that model's weekly limit
-cswap auto --once                   # one check, for cron
-cswap auto --dry-run
-cswap auto --strategy consume-first
+openswap auto                          # foreground, polls every 60s
+openswap auto --threshold 80
+openswap auto --model Fable            # also honor that model's weekly limit
+openswap auto --once                   # one check, for cron
+openswap auto --dry-run
+openswap auto --strategy consume-first
 ```
 
 From the extra: Settings → **Auto-switch accounts**.
 
-A LaunchAgent extra with auto-switch on is the usual “leave it running” setup on macOS. You do not also need a `cswap auto` terminal.
+A LaunchAgent extra with auto-switch on is the usual “leave it running” setup on macOS. You do not also need a `openswap auto` terminal.
 
 ## Strategies
 
-Set with `cswap auto --strategy …`, `cswap config set autoswitch.strategy …`, or Settings → Auto-switch strategy.
+Set with `openswap auto --strategy …`, `openswap config set autoswitch.strategy …`, or Settings → Auto-switch strategy.
 
 | Strategy | When it moves | Who it picks |
 | --- | --- | --- |
@@ -53,31 +53,31 @@ A manual pick from the extra (clicking a card, Rotate, or Best) starts that same
 By default only the account-wide 5h / 7d windows drive switching. If you burn a model’s weekly limit first (for example Fable):
 
 ```bash
-cswap auto --model Fable
-cswap config set autoswitch.model Fable
-cswap config set autoswitch.model Fable,Opus
-cswap config set autoswitch.model all
+openswap auto --model Fable
+openswap config set autoswitch.model Fable
+openswap config set autoswitch.model Fable,Opus
+openswap config set autoswitch.model all
 ```
 
-Names are Anthropic `display_name`s, case-insensitive. They appear as extra rows in `cswap list` and in the popover.
+Names are Anthropic `display_name`s, case-insensitive. They appear as extra rows in `openswap list` and in the popover.
 
 ## Safety
 
 - Switches take the same credential locks Claude Code uses, so a swap never collides with a token refresh.
 - Failed usage fetches keep the last-known numbers and back off. An expired token on an idle machine makes the engine **hold**, not fail over (Claude Code refreshes on your next message).
-- A dead refresh token quarantines that slot until you log in and `cswap add --slot N`, or import a known-good backup.
+- A dead refresh token quarantines that slot until you log in and `openswap add --slot N`, or import a known-good backup.
 - API-key accounts are skipped unless `autoswitch.includeApiKeyAccounts` is true.
-- Disabled accounts (`cswap disable`) are out of rotation.
+- Disabled accounts (`openswap disable`) are out of rotation.
 
 ## Cron / `--once`
 
 Exit codes: `0` switched, `1` error, `2` nothing to do, `3` blocked (no viable target).
 
 ```bash
-*/5 * * * * cswap auto --once --json >> ~/.cswap-auto.log 2>&1
+*/5 * * * * openswap auto --once --json >> ~/.openswap-auto.log 2>&1
 ```
 
-`--json` on `cswap auto` is an event stream (one object per line): `poll`, `switch`, `no-switch`, `account-quarantined`, `all-exhausted`, `error`. Ignore unknown kinds.
+`--json` on `openswap auto` is an event stream (one object per line): `poll`, `switch`, `no-switch`, `account-quarantined`, `all-exhausted`, `error`. Ignore unknown kinds.
 
 ## Shared files
 

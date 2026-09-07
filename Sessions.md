@@ -1,23 +1,23 @@
 # Sessions and directory maps
 
-`cswap switch` changes the **default** Claude Code login (every terminal and the VS Code extension). `cswap run` launches Claude Code as one account **in this terminal only**, so two accounts can work at the same time.
+`openswap switch` changes the **default** Claude Code login (every terminal and the VS Code extension). `openswap run` launches Claude Code as one account **in this terminal only**, so two accounts can work at the same time.
 
 ## Run
 
 ```bash
-cswap run 2                        # account 2, here only
-cswap run user@example.com
-cswap run work                     # alias
-cswap run 2 -- --resume            # everything after -- goes to claude
-cswap run 2 --share-history        # same chat history as the default login
-cswap run 2 --require-session      # refuse if 2 is already the default login
+openswap run 2                        # account 2, here only
+openswap run user@example.com
+openswap run work                     # alias
+openswap run 2 -- --resume            # everything after -- goes to claude
+openswap run 2 --share-history        # same chat history as the default login
+openswap run 2 --require-session      # refuse if 2 is already the default login
 ```
 
 Sessions reuse your normal `~/.claude` setup (settings, CLAUDE.md, skills, MCP). Each account keeps its own chat history unless you pass `--share-history`.
 
-If you `cswap run` the account that is already the default login, cswap launches plain `claude` instead of a session (a second copy of the active credential would go stale). Scripts that need isolation can pass `--require-session`.
+If you `openswap run` the account that is already the default login, openswap launches plain `claude` instead of a session (a second copy of the active credential would go stale). Scripts that need isolation can pass `--require-session`.
 
-While a session is running, `cswap switch` will refuse to move the default login onto that account if the stored backup has fallen behind. Exit the session first, or pick another account. When the session exits, its refreshed token is written back into the backup.
+While a session is running, `openswap switch` will refuse to move the default login onto that account if the stored backup has fallen behind. Exit the session first, or pick another account. When the session exits, its refreshed token is written back into the backup.
 
 ## MCP and history
 
@@ -27,18 +27,18 @@ While a session is running, `cswap switch` will refuse to move the default login
 
 ## Map a directory to an account
 
-Bind a folder to a slot. A bare `cswap run` in that tree launches that account in session mode (work account in work repos, personal elsewhere):
+Bind a folder to a slot. A bare `openswap run` in that tree launches that account in session mode (work account in work repos, personal elsewhere):
 
 ```bash
-cswap map 2 ~/work/client-app
-cswap map user@example.com         # current directory
-cswap map                          # list
-cswap unmap ~/work/client-app
+openswap map 2 ~/work/client-app
+openswap map user@example.com         # current directory
+openswap map                          # list
+openswap unmap ~/work/client-app
 
 cd ~/work/client-app/src
-cswap run                          # account 2, session mode
+openswap run                          # account 2, session mode
 ```
 
-Subfolders inherit the nearest mapped ancestor. In an unmapped directory, `cswap run` launches plain `claude` on the default login.
+Subfolders inherit the nearest mapped ancestor. In an unmapped directory, `openswap run` launches plain `claude` on the default login.
 
-Mappings are per-machine (not part of `cswap export`) and are removed when their account is removed.
+Mappings are per-machine (not part of `openswap export`) and are removed when their account is removed.
