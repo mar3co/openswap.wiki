@@ -1,6 +1,6 @@
 # Features
 
-Everything this fork adds on top of [upstream openswap](https://github.com/realiti4/openswap), plus the core CLI you already get.
+What OpenSwap does today: the CLI, TUI, macOS extra, Desktop widget, and 5-hour kickoff. OpenSwap is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap).
 
 ## Core (CLI and TUI)
 
@@ -65,8 +65,8 @@ Guide: [Desktop widget](Desktop-Widget)
 
 The time you set is the **start**, not “9:00 minus 5 hours.” Guide: [5-hour kickoff](Five-Hour-Kickoff)
 
-## Not in this fork (yet)
+## Not yet
 
 - Placing the extra next to Claude’s extra automatically (Cmd-drag it)
-- Placing the widget automatically (Edit Widgets → openswap)
+- Placing the widget automatically (Edit Widgets → OpenSwap)
 - A `openswap kickoff` CLI command (kickoff is extra-only)
