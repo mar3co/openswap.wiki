@@ -6,7 +6,7 @@ openswap status                     show current account
 openswap switch                     rotate to the next account
 openswap switch <num|email|alias>   switch to a specific account
 openswap add                        add the current account
-openswap add-token [TOKEN|-]        register a setup-token or API key
+openswap add-token [TOKEN|-]        register an API key or setup-token
 openswap remove <num|email>         remove an account
 openswap disable <num|email>        hold an account out of auto-rotation
 openswap enable <num|email>         return a disabled account to rotation
@@ -88,6 +88,6 @@ Weekly windows may include pace fields (`expectedPct`, `aheadOfPace`, `projected
 
 ## After a switch, do I restart?
 
-Usually no. Linux and Windows re-read the credential file on the next message. macOS Keychain is cached ~30 seconds. Restart Claude Code only if you want the new account instantly.
+Usually no. macOS Keychain is cached ~30 seconds. Restart Claude Code only if you want the new account instantly.
 
 You can keep the same conversation after switching. The first message on the new account may use extra usage while the conversation cache rebuilds.

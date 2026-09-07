@@ -7,6 +7,7 @@ What OpenSwap does today: the CLI, TUI, macOS extra, Desktop widget, and 5-hour 
 | Feature | Where | Notes |
 | --- | --- | --- |
 | Save and switch Claude Code logins | `openswap add`, `openswap switch` | Does not log you out |
+| API key or setup token slots | `openswap add-token`, extra Add | Switch-only; no 5h/7d bars. Kickoff and autoswitch skip API keys |
 | 5-hour and 7-day usage | `openswap list`, TUI, extra, widget | Same numbers everywhere |
 | Per-model weekly limits (Fable, …) | `openswap list`, popover, title option | Fold into auto-switch with `autoswitch.model` |
 | Auto-rotate near a limit | `openswap auto`, extra Settings | Shared engine and `settings.json` |

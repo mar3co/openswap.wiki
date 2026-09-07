@@ -2,9 +2,10 @@
 
 ## Requirements
 
+- macOS (OpenSwap ships the extra, widget, and kickoff here)
 - Python 3.12 or newer
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) installed and logged in
-- macOS extras: the `menubar` extra (`rumps`), and for the widget Xcode plus an Apple Development signing identity
+- For the widget: Xcode plus an Apple Development signing identity
 
 ## Install
 
@@ -69,7 +70,7 @@ openswap switch work            # alias
 openswap switch --strategy best # most quota left
 ```
 
-You usually do not need to restart Claude Code. On Linux and Windows the next message picks up the new login. On macOS, Keychain is cached for about 30 seconds; restart Claude Code (or the VS Code extension tab) only if you want it instantly.
+You usually do not need to restart Claude Code. macOS Keychain is cached for about 30 seconds; restart Claude Code (or the VS Code extension tab) only if you want the new account instantly.
 
 ## Auto-rotate
 

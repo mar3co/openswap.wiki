@@ -12,19 +12,19 @@ openswap add --alias work
 
 If a token has expired, the extra card says **Signed out**. Click that card: it opens Claude login when needed, and only captures when the live login is that same account (email and org). Or log in with Claude Code yourself, then **More → Refresh current credentials** / `openswap add`. That updates the stored credentials instead of creating a duplicate.
 
-### From a setup-token or API key
+### From an API key or setup token
 
-Useful on a headless machine, or when someone hands you a token:
+Paste a managed API key (`sk-ant-api…`) or an OAuth setup token (`sk-ant-oat01-…`). Extra: **More → Add account → From API key or setup token…**. CLI:
 
 ```bash
+openswap add-token sk-ant-api03-...          # API key (switch only, no usage bars)
 openswap add-token sk-ant-oat01-...          # OAuth setup-token
-openswap add-token sk-ant-api03-...          # managed API key
-openswap add-token sk-ant-oat01-... --slot 3
+openswap add-token sk-ant-api03-... --slot 3
 openswap add-token - --slot 3                # stdin
 openswap add-token --email you@example.com   # optional label
 ```
 
-API-key accounts have no subscription quota, so they show no usage. Auto-switch will not rotate onto them unless you set `autoswitch.includeApiKeyAccounts`.
+API-key slots have no 5h/7d quota. Kickoff skips them. Auto-switch skips them unless you set `autoswitch.includeApiKeyAccounts`. `openswap run` is OAuth-only. Combined remaining on the widget omits them.
 
 ## List and status
 

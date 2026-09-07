@@ -45,4 +45,4 @@ uv tool install --editable '.[menubar]'
 openswap add
 ```
 
-Details, including Linux/Windows and upgrades, are in [Getting started](Getting-Started).
+Details and upgrades: [Getting started](Getting-Started). OpenSwap ships for macOS.

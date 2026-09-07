@@ -7,7 +7,7 @@ Two JSON files in the backup directory. You rarely need to edit them by hand.
 | `settings.json` | CLI, TUI, extra | `autoswitch.*` and `ui.theme` |
 | `menubar_settings.json` | Extra only | Title, refresh, auto on/off, kickoff, asterisk |
 
-Backup directory: `~/.claude-swap-backup/` on macOS and Windows. On Linux/WSL: `${XDG_DATA_HOME:-~/.local/share}/openswap/`.
+Backup directory on macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder.
 
 ```bash
 openswap config                 # effective values (`(default)` = not set)
@@ -64,6 +64,4 @@ Changed from Settings in the popover (and Advanced):
 | `sequence.json` | Slot order |
 | `openswap.log` | Switch history (More → Switch history) |
 | `sessions/` | Session-mode profiles (`openswap run`) |
-| `credentials/` | File-based credentials on Linux/Windows |
-
-macOS credentials live in the Keychain, not in that folder.
+Credentials live in the macOS Keychain, not in that folder.
