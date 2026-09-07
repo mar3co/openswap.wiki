@@ -1,8 +1,16 @@
 # Desktop widget (macOS)
 
-A WidgetKit widget for Notification Center and the Desktop. Small: the active account. Medium: up to three accounts. Large: up to six.
+A WidgetKit widget for Notification Center and the Desktop. Small: up to two accounts with the most remaining, not locked to whoever is active. Medium: up to three accounts. Large: up to six. Extra large: up to ten.
 
 Python cannot host WidgetKit, so cswap ships a small signed host app (`cswap Widget.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/cswap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). A signed-out card is repaired the same way as in the extra, not switched onto a dead backup. Disabled accounts are not tappable.
+
+Right-click the widget and choose Edit Widget:
+
+- **Layout:** all accounts, combined remaining, or one account
+- **Windows:** 5-hour, 7-day, or both
+- **Account:** used when layout is one account
+
+Combined remaining is remaining 5-hour or 7-day slots across healthy accounts (20% used + 80% used is `1.0 / 2` left, not 50%). It does not average personal with Ads Online, and it does not blend 5h with 7d. Tap the combined number to switch to the account with the most remaining. If the extra has not painted in 10 minutes, the widget shows when it last updated.
 
 ## Requirements
 

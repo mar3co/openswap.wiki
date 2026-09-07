@@ -44,7 +44,10 @@ Guide: [Menu bar](Menu-Bar)
 
 | Feature | Where | Notes |
 | --- | --- | --- |
-| Small / medium / large | Notification Center and Desktop | Active account, up to 3, up to 6 |
+| Small / medium / large / extra large | Notification Center and Desktop | Small is most remaining (not locked to active); up to 3 / 6 / 10 |
+| Edit Widget | Right-click the widget | All accounts, combined remaining, or one account; 5h / 7d / both |
+| Combined remaining | Widget | Remaining slots across healthy accounts, not an average percent |
+| Last updated | Widget footer | When the snapshot is older than 10 minutes |
 | Tap to switch | Widget | Extra must be running; same cooldown as a card click |
 | Live countdown | WidgetKit timeline | Extra writes a snapshot JSON |
 | Dark Mode | System appearance / wallpaper | Dynamic colors |
