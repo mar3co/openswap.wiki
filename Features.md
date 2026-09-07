@@ -1,14 +1,14 @@
 # Features
 
-What OpenSwap does today: the CLI, TUI, macOS extra, Desktop widget, and 5-hour kickoff. OpenSwap is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap).
+What OpenSwap does today: the CLI, macOS extra, Desktop widget, and 5-hour kickoff. OpenSwap is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap).
 
-## Core (CLI and TUI)
+## Core (CLI)
 
 | Feature | Where | Notes |
 | --- | --- | --- |
 | Save and switch Claude Code logins | `openswap add`, `openswap switch` | Does not log you out |
 | API key or setup token slots | `openswap add-token`, extra Add | Switch-only; no 5h/7d bars. Kickoff and autoswitch skip API keys |
-| 5-hour and 7-day usage | `openswap list`, TUI, extra, widget | Same numbers everywhere |
+| 5-hour and 7-day usage | `openswap list`, extra, widget | Same numbers everywhere |
 | Per-model weekly limits (Fable, …) | `openswap list`, popover, title option | Fold into auto-switch with `autoswitch.model` |
 | Auto-rotate near a limit | `openswap auto`, extra Settings | Shared engine and `settings.json` |
 | **best** strategy | default | Stay until ~90%, then most quota left |

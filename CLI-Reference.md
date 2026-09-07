@@ -25,8 +25,6 @@ openswap config [set KEY VALUE]     show or change settings
 openswap unclaimed [--purge ID]     list or drop stashed credentials
 openswap export <path>              export accounts
 openswap import <path>              import accounts
-openswap tui                        interactive dashboard (also: bare openswap)
-openswap watch                      dashboard, live watch page
 openswap menubar                    macOS extra (foreground)
 openswap menubar --install-service  keep the extra running via launchd
 openswap widget --install           macOS Desktop / Notification Center widget

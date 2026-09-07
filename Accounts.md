@@ -66,7 +66,7 @@ openswap swap 1 2
 openswap remove 2
 ```
 
-Disable is for a work account you do not want auto-switch to touch, or one you are resting. The TUI and the extra can toggle the same state.
+Disable is for a work account you do not want auto-switch to touch, or one you are resting. The extra and `openswap disable` / `openswap enable` toggle the same state.
 
 ## Two orgs, same email
 

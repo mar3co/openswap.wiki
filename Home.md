@@ -2,7 +2,7 @@
 
 How to **use** OpenSwap (`openswap`): switch Claude Code accounts, read usage, auto-rotate, and run the macOS extra and widget.
 
-This wiki is the user guide for [OpenSwap](https://github.com/mar3co/openswap), an OpenSoft app. It is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap). It includes the CLI and TUI plus a native menu bar extra, Desktop widget, and scheduled 5-hour window kickoff.
+This wiki is the user guide for [OpenSwap](https://github.com/mar3co/openswap), an OpenSoft app. It is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap). It includes the CLI plus a native menu bar extra, Desktop widget, and scheduled 5-hour window kickoff.
 
 Hacking on the code (layout, tests, widget signing) lives in [`docs/`](https://github.com/mar3co/openswap/tree/main/docs) in the repo, not here.
 

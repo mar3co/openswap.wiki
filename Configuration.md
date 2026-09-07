@@ -4,7 +4,7 @@ Two JSON files in the backup directory. You rarely need to edit them by hand.
 
 | File | Who uses it | What it holds |
 | --- | --- | --- |
-| `settings.json` | CLI, TUI, extra | `autoswitch.*` and `ui.theme` |
+| `settings.json` | CLI, extra | `autoswitch.*` and `ui.theme` |
 | `menubar_settings.json` | Extra only | Title, refresh, auto on/off, kickoff, asterisk |
 
 Backup directory on macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder.
@@ -38,7 +38,7 @@ See [Auto-switch](Auto-Switch).
 
 ## `ui.theme`
 
-`dark`, `light`, or `auto` (follow the terminal). This is the TUI/CLI theme, not the extra’s Dark Mode (the extra follows System Settings → Appearance).
+`dark`, `light`, or `auto` (follow the terminal). This is the CLI color theme, not the extra’s Dark Mode (the extra follows System Settings → Appearance).
 
 ```bash
 openswap config set ui.theme dark
