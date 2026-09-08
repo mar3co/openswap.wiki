@@ -4,7 +4,6 @@
 - [Getting started](Getting-Started)
 - [Accounts](Accounts)
 - [Auto-switch](Auto-Switch)
-- [Sessions](Sessions)
 
 **macOS**
 - [Menu bar](Menu-Bar)

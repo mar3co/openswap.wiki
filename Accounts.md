@@ -24,7 +24,7 @@ openswap add-token - --slot 3                # stdin
 openswap add-token --email you@example.com   # optional label
 ```
 
-API-key slots have no 5h/7d quota. Kickoff skips them. Auto-switch skips them unless you set `autoswitch.includeApiKeyAccounts`. `openswap run` is OAuth-only. Combined remaining on the widget omits them.
+API-key slots have no 5h/7d quota. Kickoff skips them. Auto-switch skips them unless you set `autoswitch.includeApiKeyAccounts`. Combined remaining on the widget omits them.
 
 ## List and status
 

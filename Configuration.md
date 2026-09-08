@@ -63,5 +63,5 @@ Changed from Settings in the popover (and Advanced):
 | `autoswitch_state.json` | Last switch, cooldown, quarantines; delete to reset |
 | `sequence.json` | Slot order |
 | `openswap.log` | Switch history (More → Switch history) |
-| `sessions/` | Session-mode profiles (`openswap run`) |
+| `sessions/` | Isolated profiles for idle-slot 5-hour kickoff |
 Credentials live in the macOS Keychain, not in that folder.

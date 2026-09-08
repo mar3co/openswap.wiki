@@ -14,7 +14,6 @@ Hacking on the code (layout, tests, widget signing) lives in [`docs/`](https://g
 | Install and save my first accounts | [Getting started](Getting-Started) |
 | Switch, alias, disable, or remove accounts | [Accounts](Accounts) |
 | Rotate before I hit a rate limit | [Auto-switch](Auto-Switch) |
-| Run two accounts at the same time | [Sessions](Sessions) |
 | Use the macOS extra | [Menu bar](Menu-Bar) |
 | Put usage on the Desktop | [Desktop widget](Desktop-Widget) |
 | Open idle 5-hour windows on a schedule | [5-hour kickoff](Five-Hour-Kickoff) |
@@ -29,7 +28,6 @@ Hacking on the code (layout, tests, widget signing) lives in [`docs/`](https://g
 Claude Code  ←  default login (~/.claude)
                  │
                  ├── openswap switch / auto     change the default login
-                 ├── openswap run N             this terminal only (session)
                  ├── menu bar extra          popover + notifications + auto
                  └── Desktop widget          reads a snapshot the extra writes
 ```

@@ -40,8 +40,6 @@ If bundle IDs flipped (different Apple team), remove the old widget and add it a
 
 Wait ~30 seconds on macOS (Keychain cache), or restart Claude Code / reopen the VS Code extension tab.
 
-`openswap run` sessions: exit the session before switching the default login onto that same account if openswap refuses.
-
 ## Auto-switch is not picking the account that resets soon
 
 Default strategy is **best**: stay until ~90% of the binding 5h/7d window. The countdown you see (2 hours on a 7d row) is ignored until then.

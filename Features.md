@@ -14,12 +14,10 @@ What OpenSwap does today: the CLI, macOS extra, Desktop widget, and 5-hour kicko
 | **best** strategy | default | Stay until ~90%, then most quota left |
 | **consume-first** strategy | Settings or `openswap config` | Soonest **weekly** reset (use-it-or-lose-it) |
 | **soonest-5h** strategy | Settings or `openswap config` | Soonest **5-hour** session reset |
-| Parallel accounts | `openswap run` | This terminal only |
-| Directory maps | `openswap map` | Bare `openswap run` in a repo picks the account |
 | Aliases, disable, export/import | CLI and extra More menu | Disable keeps the login, skips rotation |
 | JSON for scripts | `--json` | `auto --json` is an event stream |
 
-Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-switch](Auto-Switch) · [Sessions](Sessions) · [CLI reference](CLI-Reference)
+Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-switch](Auto-Switch) · [CLI reference](CLI-Reference)
 
 ## macOS extra
 

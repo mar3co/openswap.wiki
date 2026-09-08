@@ -93,6 +93,5 @@ That starts the extra now and at every login. Click it for usage bars. See [Menu
 ## Next
 
 - [Accounts](Accounts)
-- [Sessions](Sessions) if you want two accounts working at once
 - [Desktop widget](Desktop-Widget)
 - [Troubleshooting](Troubleshooting) if `openswap add` or a switch fails

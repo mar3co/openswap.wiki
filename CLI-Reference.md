@@ -10,11 +10,6 @@ openswap add-token [TOKEN|-]        register an API key or setup-token
 openswap remove <num|email>         remove an account
 openswap disable <num|email>        hold an account out of auto-rotation
 openswap enable <num|email>         return a disabled account to rotation
-openswap run <num|email> [-- ...]   run as an account, this terminal only
-openswap run                        run the current dir's mapped account
-openswap map <num|email> [path]     map a directory to an account
-openswap map                        list directory mappings
-openswap unmap [path]               remove a directory mapping
 openswap alias <num|email> <name>   set a short alias
 openswap alias <num|email> --unset  remove an alias
 openswap alias                      list aliases
@@ -47,7 +42,6 @@ openswap list --json
 openswap add --slot 3
 openswap add --alias work
 openswap add-token sk-ant-oat01-... --email you@example.com
-openswap run 2 -- --resume
 openswap auto --once --json
 openswap auto --strategy consume-first
 openswap auto --model Fable
