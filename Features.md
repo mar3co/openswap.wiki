@@ -14,7 +14,7 @@ What OpenSwap does today: the CLI, macOS extra, Desktop widget, and 5-hour kicko
 | **best** strategy | default | Stay until ~90%, then most quota left |
 | **consume-first** strategy | Settings or `openswap config` | Soonest **weekly** reset (use-it-or-lose-it) |
 | **soonest-5h** strategy | Settings or `openswap config` | Soonest **5-hour** session reset |
-| Aliases, disable, export/import | CLI and extra More menu | Disable keeps the login, skips rotation |
+| Aliases, disable, export/import | CLI | `openswap export` / `import`. Disable keeps the login, skips rotation |
 | JSON for scripts | `--json` | `auto --json` is an event stream |
 
 Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-switch](Auto-Switch) · [CLI reference](CLI-Reference)
