@@ -23,12 +23,11 @@ openswap import <path>              import accounts
 openswap menubar                    macOS extra (foreground)
 openswap menubar --install-service  keep the extra running via launchd
 openswap widget --install           macOS Desktop / Notification Center widget
-openswap upgrade                    self-upgrade
 openswap purge                      remove all openswap data
 openswap help
 ```
 
-Aliases: `ls` = `list`, `rm` = `remove`, `update` = `upgrade`.
+Aliases: `ls` = `list`, `rm` = `remove`.
 
 Original flag spellings (`openswap --switch`, `openswap --list`, …) still work.
 
