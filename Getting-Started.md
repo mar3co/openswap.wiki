@@ -24,17 +24,10 @@ An editable install keeps `openswap` pointed at the clone, so `openswap widget -
 ### Upgrade
 
 ```bash
-git pull
-uv tool install --editable '.[menubar]'
+openswap upgrade
 ```
 
-`openswap upgrade` refuses PyPI.
-
-After an upgrade, restart the extra so it loads the new code:
-
-```bash
-launchctl kickstart -k "gui/$(id -u)/com.opensoft.openswap.menubar"
-```
+That runs `git pull` in this checkout, `uv tool install --editable '.[menubar]'`, and refreshes installed LaunchAgents. OpenSwap is not on PyPI. If you moved the clone, reinstall from the new path.
 
 ## Save your accounts
 
