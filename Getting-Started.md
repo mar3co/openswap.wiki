@@ -27,7 +27,7 @@ An editable install keeps `openswap` pointed at the clone, so `openswap widget -
 openswap upgrade
 ```
 
-That runs `git pull` in this checkout, `uv tool install --editable '.[menubar]'`, and refreshes installed LaunchAgents. OpenSwap is not on PyPI. If you moved the clone, reinstall from the new path.
+That runs `git pull` in this checkout, `uv tool install --force --editable '.[menubar]'`, and refreshes installed LaunchAgents. OpenSwap is not on PyPI. If you moved the clone, reinstall from the new path.
 
 ## Save your accounts
 
