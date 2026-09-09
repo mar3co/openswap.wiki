@@ -64,6 +64,15 @@ Guide: [Desktop widget](Desktop-Widget)
 
 The time you set is the **start**, not “9:00 minus 5 hours.” Guide: [5-hour kickoff](Five-Hour-Kickoff)
 
+## Claude Code status line
+
+| Feature | Where | Notes |
+| --- | --- | --- |
+| Account name on your existing line | `openswap statusline --install` | Opt-in. Keeps your status line; adds the OpenSwap account name on the row with the percentages |
+| Uninstall | `openswap statusline --uninstall` | Restores the previous command, or removes a line we created |
+
+Guide: [Status line](Status-Line)
+
 ## Not in this product
 
 - Terminal dashboard (`openswap tui` / `openswap watch`): gone. Use the extra or `openswap list`.

@@ -87,4 +87,5 @@ That starts the extra now and at every login. Click it for usage bars. See [Menu
 
 - [Accounts](Accounts)
 - [Desktop widget](Desktop-Widget)
+- [Status line](Status-Line) (optional: account name in Claude Code)
 - [Troubleshooting](Troubleshooting) if `openswap add` or a switch fails

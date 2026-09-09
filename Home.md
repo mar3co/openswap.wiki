@@ -17,6 +17,7 @@ Hacking on the code (layout, tests, widget signing) lives in [`docs/`](https://g
 | Use the macOS extra | [Menu bar](Menu-Bar) |
 | Put usage on the Desktop | [Desktop widget](Desktop-Widget) |
 | Open idle 5-hour windows on a schedule | [5-hour kickoff](Five-Hour-Kickoff) |
+| Show the account name in Claude Code | [Status line](Status-Line) |
 | Change threshold, strategy, theme | [Configuration](Configuration) |
 | Move accounts between machines | [Backup](Backup) |
 | Fix a stuck extra, token, or widget | [Troubleshooting](Troubleshooting) |

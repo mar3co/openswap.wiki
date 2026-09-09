@@ -12,6 +12,7 @@
 
 **Reference**
 - [Configuration](Configuration)
+- [Status line](Status-Line)
 - [Backup](Backup)
 - [Troubleshooting](Troubleshooting)
 - [CLI reference](CLI-Reference)

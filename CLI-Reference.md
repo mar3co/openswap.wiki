@@ -23,6 +23,7 @@ openswap import <path>              import accounts
 openswap menubar                    macOS extra (foreground)
 openswap menubar --install-service  keep the extra running at login
 openswap widget --install           macOS Desktop / Notification Center widget
+openswap statusline --install       wrap Claude Code status line (opt-in)
 openswap upgrade                    update this git checkout (not PyPI)
 openswap purge                      remove all OpenSwap data
 openswap help
@@ -49,6 +50,7 @@ openswap config set autoswitch.threshold 80
 openswap menubar --service-status
 openswap widget --status
 openswap widget --uninstall
+openswap statusline --uninstall
 ```
 
 ## JSON
