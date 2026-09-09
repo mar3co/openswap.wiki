@@ -2,7 +2,7 @@
 
 A WidgetKit widget for Notification Center and the Desktop. Small: up to two accounts with the most remaining, not locked to whoever is active. Medium: up to three accounts. Large: up to six. Extra large: up to ten.
 
-Python cannot host WidgetKit, so openswap ships a small signed host app (`OpenSwap.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/openswap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). A signed-out card is repaired the same way as in the extra, not switched onto a dead backup. Disabled accounts are not tappable.
+Python cannot host WidgetKit, so openswap ships a small signed host app (`OpenSwap.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/OpenSwap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). A signed-out card is repaired the same way as in the extra, not switched onto a dead backup. Disabled accounts are not tappable.
 
 Right-click the widget and choose Edit Widget:
 
@@ -62,6 +62,6 @@ The widget uses dynamic colors and follows Light / Dark, including Desktop widge
 ## Empty or stale numbers
 
 - Start the extra: `openswap menubar --install-service`
-- Confirm the snapshot exists: `~/Library/Application Support/openswap/widget-snapshot.json`
+- Confirm the snapshot exists: `~/Library/Application Support/OpenSwap/widget-snapshot.json`
 - `openswap widget --status` should show the host loaded
 - Rebuild if you moved machines: `openswap widget --install`

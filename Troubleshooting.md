@@ -24,7 +24,7 @@ That is the old icon slot. With **Show asterisk in menu bar** off (default), the
 1. Extra must be running (`openswap menubar --service-status`).
 2. `openswap widget --status` should show the app present and the host loaded.
 3. Add it from Edit Widgets; search for **openswap**. Nothing can place it for you.
-4. Snapshot file: `~/Library/Application Support/openswap/widget-snapshot.json`.
+4. Snapshot file: `~/Library/Application Support/OpenSwap/widget-snapshot.json`.
 5. Rebuild: `openswap widget --install`. Needs this git checkout and Xcode.
 
 If bundle IDs flipped (different Apple team), remove the old widget and add it again.
@@ -50,7 +50,7 @@ Use **consume-first** (soonest weekly reset):
 openswap config set autoswitch.strategy consume-first
 ```
 
-Or More → Settings → Auto-switch strategy → Soonest weekly reset. Restart the extra (or the `openswap auto` process) so it reloads settings.
+Or Settings → Auto-switch strategy → Soonest weekly reset. Restart the extra (or the `openswap auto` process) so it reloads settings.
 
 See [Auto-switch](Auto-Switch).
 

@@ -64,6 +64,11 @@ Guide: [Desktop widget](Desktop-Widget)
 
 The time you set is the **start**, not “9:00 minus 5 hours.” Guide: [5-hour kickoff](Five-Hour-Kickoff)
 
+## Not in this product
+
+- Terminal dashboard (`openswap tui` / `openswap watch`): gone. Use the extra or `openswap list`.
+- Session mode (`openswap run` / `map` / `unmap`): gone. Switch with the extra or `openswap list` / `openswap switch`. [Sessions](Sessions).
+
 ## Not yet
 
 - Placing the extra next to Claude’s extra automatically (Cmd-drag it)

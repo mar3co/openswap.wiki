@@ -82,3 +82,7 @@ Weekly windows may include pace fields (`expectedPct`, `aheadOfPace`, `projected
 Usually no. macOS Keychain is cached ~30 seconds. Restart Claude Code only if you want the new account instantly.
 
 You can keep the same conversation after switching. The first message on the new account may use extra usage while the conversation cache rebuilds.
+
+## Gone
+
+`openswap tui`, `watch`, `run`, `map`, and `unmap` exit 2. Use the extra or `openswap list` / `openswap switch`. [Sessions](Sessions).

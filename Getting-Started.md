@@ -71,7 +71,7 @@ You usually do not need to restart Claude Code. macOS Keychain is cached for abo
 openswap auto
 ```
 
-When the active account’s 5-hour or 7-day window reaches 90%, openswap moves you to the account with the most quota left. Turn this on from the extra instead if you prefer: More → Settings → Auto-switch accounts.
+When the active account’s 5-hour or 7-day window reaches 90%, openswap moves you to the account with the most quota left. Turn this on from the extra instead if you prefer: Settings → Auto-switch accounts.
 
 See [Auto-switch](Auto-Switch).
 
