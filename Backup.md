@@ -27,4 +27,4 @@ openswap purge
 uv tool uninstall openswap
 ```
 
-`openswap purge` removes all openswap data (backups, settings, sessions). It does not log you out of Claude Code.
+`openswap purge` removes all OpenSwap data (backups, settings, sessions). It does not log you out of Claude Code.

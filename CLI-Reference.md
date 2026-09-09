@@ -21,9 +21,10 @@ openswap unclaimed [--purge ID]     list or drop stashed credentials
 openswap export <path>              export accounts
 openswap import <path>              import accounts
 openswap menubar                    macOS extra (foreground)
-openswap menubar --install-service  keep the extra running via launchd
+openswap menubar --install-service  keep the extra running at login
 openswap widget --install           macOS Desktop / Notification Center widget
-openswap purge                      remove all openswap data
+openswap upgrade                    update this git checkout (not PyPI)
+openswap purge                      remove all OpenSwap data
 openswap help
 ```
 

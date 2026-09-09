@@ -34,8 +34,8 @@ Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-swit
 | Auto-switch from the extra | Settings | Same engine as `openswap auto` |
 | Strategy picker | Settings | best / consume-first / soonest-5h |
 | Notifications | System | Switch, quarantine, exhausted, kickoff |
-| Remember position | Cmd-drag | Autosave name `com.opensoft.openswap.menubar` |
-| Start at login | `openswap menubar --install-service` | launchd, no `.app` |
+| Remember position | Cmd-drag | Position is remembered |
+| Start at login | `openswap menubar --install-service` | Starts at login, not a Dock app |
 
 Guide: [Menu bar](Menu-Bar)
 
@@ -48,9 +48,9 @@ Guide: [Menu bar](Menu-Bar)
 | Combined remaining | Widget | Remaining slots across healthy accounts, not an average percent |
 | Last updated | Widget footer | When the snapshot is older than 10 minutes |
 | Tap to switch | Widget | Extra must be running; same cooldown as a card click |
-| Live countdown | WidgetKit timeline | Extra writes a snapshot JSON |
-| Dark Mode | System appearance / wallpaper | Dynamic colors |
-| Signed host + appex | `openswap widget --install` | Needs this git checkout and Xcode |
+| Live countdown | Widget | Extra writes a snapshot the widget reads |
+| Dark Mode | System appearance / wallpaper | Follows Light / Dark |
+| Signed host app | `openswap widget --install` | Needs this git checkout and Xcode |
 
 Guide: [Desktop widget](Desktop-Widget)
 

@@ -1,6 +1,6 @@
 # Accounts
 
-Each saved login is a **slot** (`Account-1`, `Account-2`, …). openswap swaps only that account’s Claude login. Machine-wide MCP / plugin OAuth stays put.
+Each saved login is a **slot** (`Account-1`, `Account-2`, …). OpenSwap swaps only that account’s Claude login. Machine-wide MCP / plugin OAuth stays put.
 
 ## Add
 
@@ -70,7 +70,7 @@ Disable is for a work account you do not want auto-switch to touch, or one you a
 
 ## Two orgs, same email
 
-Claude Code can have two organizations on the same user. openswap tells them apart by org UUID, not by email. Give each slot an alias (`personal`, `adsonline`) so the extra and `openswap list` stay readable.
+Claude Code can have two organizations on the same user. OpenSwap tells them apart by organization, not by email. Give each slot an alias (`personal`, `adsonline`) so the extra and `openswap list` stay readable.
 
 A warning that two slots “hold the same credential” means the **stored credential fingerprint** matches (one slot’s backup was overwritten). Same email with different orgs is expected and is not that warning.
 

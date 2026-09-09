@@ -13,7 +13,7 @@ openswap menubar --uninstall-service
 
 `openswap menubar` without `--install-service` runs in the foreground and dies with that terminal.
 
-The agent is `~/Library/LaunchAgents/com.opensoft.openswap.menubar.plist`. Logs:
+The login item is `~/Library/LaunchAgents/com.opensoft.openswap.menubar.plist`. Logs:
 
 - `~/Library/Logs/com.opensoft.openswap.menubar.log`
 - `~/Library/Logs/com.opensoft.openswap.menubar.err`
@@ -68,7 +68,7 @@ Switches, quarantines, all-accounts-exhausted, and kickoff results show as macOS
 
 ## Place it next to Claude’s extra
 
-macOS has no API to pin an extra next to another app. Cmd-drag the extra where you want it. The position is remembered (`com.opensoft.openswap.menubar`).
+macOS has no API to pin an extra next to another app. Cmd-drag the extra where you want it. The position is remembered.
 
 ## Dark Mode
 

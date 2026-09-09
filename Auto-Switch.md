@@ -1,6 +1,6 @@
 # Auto-switch
 
-openswap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings.
+OpenSwap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings.
 
 ## Turn it on
 
@@ -15,7 +15,7 @@ openswap auto --strategy consume-first
 
 From the extra: Settings → **Auto-switch accounts**.
 
-A LaunchAgent extra with auto-switch on is the usual “leave it running” setup on macOS. You do not also need a `openswap auto` terminal.
+The extra at login with auto-switch on is the usual “leave it running” setup on macOS. You do not also need an `openswap auto` terminal.
 
 ## Strategies
 
@@ -23,7 +23,7 @@ Set with `openswap auto --strategy …`, `openswap config set autoswitch.strateg
 
 | Strategy | When it moves | Who it picks |
 | --- | --- | --- |
-| **best** (default) | Active account’s binding 5h or 7d window reaches the threshold (90%) | Most remaining quota |
+| **best** (default) | Active account’s 5-hour or 7-day window (whichever is closer to the limit) reaches 90% | Most remaining quota |
 | **consume-first** | Proactive, even below the threshold | Soonest **weekly** (`7d`) reset, with room to spare |
 | **soonest-5h** | Proactive, even below the threshold | Soonest **5-hour** session reset, with room to spare |
 
@@ -33,13 +33,13 @@ The popover shows a one-line hold reason when a consume strategy is on: why it i
 
 The popover’s “2 hours” on a 7d / Fable row is that weekly clock. The 5h row is the session window.
 
-## Threshold, cooldown, hysteresis
+## Threshold, cooldown, and switching gap
 
 Defaults:
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
-| `autoswitch.threshold` | 90 | Switch when the binding window reaches this percent |
+| `autoswitch.threshold` | 90 | Switch when the closer 5-hour or 7-day window reaches this percent |
 | `autoswitch.cooldownSeconds` | 300 | Minimum seconds between proactive switches |
 | `autoswitch.hysteresisPct` | 10 | Target must beat the active account by this many percent |
 | `autoswitch.intervalSeconds` | 60 | CLI poll interval |

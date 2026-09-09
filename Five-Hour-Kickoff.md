@@ -18,7 +18,7 @@ Default time is 7:00 AM local. Choices are on the hour. It will not fire before 
 - Skips accounts whose 5-hour window is still open (`resets_at` in the future)
 - Idle accounts with a stale yesterday row (percent over 0, reset already passed) **are** pinged
 - Does **not** change your default `~/.claude` login
-- The live default login is pinged in place; other slots use a session profile (`CLAUDE_CONFIG_DIR`)
+- The live default login is pinged in place; other slots use an isolated profile so the default login does not change
 - A failed day stays due and retries after 5 minutes
 
 The ping spends a little 5-hour and 7-day quota. That is inherent: opening the window is usage.

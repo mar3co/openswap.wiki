@@ -23,7 +23,7 @@ That is the old icon slot. With **Show asterisk in menu bar** off (default), the
 
 1. Extra must be running (`openswap menubar --service-status`).
 2. `openswap widget --status` should show the app present and the host loaded.
-3. Add it from Edit Widgets; search for **openswap**. Nothing can place it for you.
+3. Add it from Edit Widgets; search for **OpenSwap**. Nothing can place it for you.
 4. Snapshot file: `~/Library/Application Support/OpenSwap/widget-snapshot.json`.
 5. Rebuild: `openswap widget --install`. Needs this git checkout and Xcode.
 
@@ -42,7 +42,7 @@ Wait ~30 seconds on macOS (Keychain cache), or restart Claude Code / reopen the 
 
 ## Auto-switch is not picking the account that resets soon
 
-Default strategy is **best**: stay until ~90% of the binding 5h/7d window. The countdown you see (2 hours on a 7d row) is ignored until then.
+Default strategy is **best**: stay until ~90% of the 5-hour or 7-day window that is closer to the limit. The countdown you see (2 hours on a 7d row) is ignored until then.
 
 Use **consume-first** (soonest weekly reset):
 

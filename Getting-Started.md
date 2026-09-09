@@ -27,7 +27,7 @@ An editable install keeps `openswap` pointed at the clone, so `openswap widget -
 openswap upgrade
 ```
 
-That runs `git pull` in this checkout, `uv tool install --force --editable '.[menubar]'`, and refreshes installed LaunchAgents. OpenSwap is not on PyPI. If you moved the clone, reinstall from the new path.
+That pulls this checkout, reinstalls the tool, and refreshes the extra and widget if you installed them. OpenSwap is not on PyPI. If you moved the clone, reinstall from the new path.
 
 ## Save your accounts
 
@@ -71,7 +71,7 @@ You usually do not need to restart Claude Code. macOS Keychain is cached for abo
 openswap auto
 ```
 
-When the active account’s 5-hour or 7-day window reaches 90%, openswap moves you to the account with the most quota left. Turn this on from the extra instead if you prefer: Settings → Auto-switch accounts.
+When the active account’s 5-hour or 7-day window reaches 90%, OpenSwap moves you to the account with the most quota left. Turn this on from the extra instead if you prefer: Settings → Auto-switch accounts.
 
 See [Auto-switch](Auto-Switch).
 
