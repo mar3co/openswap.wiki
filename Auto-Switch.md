@@ -83,7 +83,7 @@ Exit codes: `0` switched, `1` error, `2` nothing to do, `3` blocked (no viable t
 
 | File | Role |
 | --- | --- |
-| `settings.json` | `autoswitch.*` policy (CLI and extra) |
+| `settings.json` | `autoswitch.*` policy (CLI and extra). `openswap config` |
 | `autoswitch_state.json` | cooldown, last switch, quarantines; delete to reset |
 | `menubar_settings.json` | extra-only: auto on/off, title, kickoff |
 

@@ -16,7 +16,7 @@ openswap alias                      list aliases
 openswap swap <a> <b>               exchange two slots
 openswap move <a> <slot>            assign an account to a slot
 openswap auto                       auto-switch near rate limits
-openswap config [set KEY VALUE]     show or change settings
+openswap config [set KEY VALUE]     show or change shared policy
 openswap unclaimed [--purge ID]     list or drop stashed credentials
 openswap export <path>              export accounts
 openswap import <path>              import accounts

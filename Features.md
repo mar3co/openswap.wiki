@@ -10,7 +10,7 @@ What OpenSwap does today: the CLI, macOS extra, Desktop widget, and 5-hour kicko
 | API key or setup token slots | `openswap add-token`, extra Add | Switch-only; no 5h/7d bars. Kickoff and autoswitch skip API keys |
 | 5-hour and 7-day usage | `openswap list`, extra, widget | Same numbers everywhere |
 | Per-model weekly limits (Fable, …) | `openswap list`, popover, title option | Fold into auto-switch with `autoswitch.model` |
-| Auto-rotate near a limit | `openswap auto`, extra Settings | Shared engine and `settings.json` |
+| Auto-rotate near a limit | `openswap auto`, extra Settings | Shared engine and `settings.json` policy; extra on/off in `menubar_settings.json` |
 | **best** strategy | default | Stay until ~90%, then most quota left |
 | **consume-first** strategy | Settings or `openswap config` | Soonest **weekly** reset (use-it-or-lose-it) |
 | **soonest-5h** strategy | Settings or `openswap config` | Soonest **5-hour** session reset |

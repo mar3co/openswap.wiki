@@ -60,7 +60,7 @@ Settings (in the popover):
 - **Auto-switch accounts**: run the engine in the extra (no extra `openswap auto` terminal).
 - **Auto-switch threshold** and **strategy**: only while auto-switch is on. Threshold is 80 / 90 / 95 / 98%. Strategy is Most quota left (`best`), Soonest weekly reset (`consume-first`), or Soonest 5-hour reset (`soonest-5h`).
 
-Policy lives in `settings.json` and is shared with the CLI. The on/off toggle lives in `menubar_settings.json`. See [Auto-switch](Auto-Switch).
+Policy lives in `settings.json` (`openswap config`) and is shared with the CLI. The on/off toggle, title, and kickoff live in `menubar_settings.json` (popover Settings). See [Auto-switch](Auto-Switch) and [Configuration](Configuration).
 
 ## Notifications
 

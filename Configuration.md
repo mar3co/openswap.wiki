@@ -1,13 +1,14 @@
 # Configuration
 
-Two JSON files in the backup directory. You rarely need to edit them by hand.
+Three JSON files in the OpenSwap directory. You rarely need to edit them by hand.
 
 | File | Who uses it | What it holds |
 | --- | --- | --- |
-| `settings.json` | CLI, extra | `autoswitch.*` and `ui.theme` |
-| `menubar_settings.json` | Extra only | Title, refresh, auto on/off, kickoff, asterisk |
+| `settings.json` | CLI and extra | Shared policy: `autoswitch.*` and CLI `ui.theme`. Edit with `openswap config` |
+| `menubar_settings.json` | Extra only | Title, refresh, auto on/off, kickoff, asterisk. Edit in popover Settings |
+| `autoswitch_state.json` | Engine | Cooldown, last switch, quarantines. Delete this file to reset |
 
-Backup directory on macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder.
+On macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder. Widget layout is per-widget in Edit Widget, not these files.
 
 ```bash
 openswap config                 # effective values (`(default)` = not set)
@@ -19,7 +20,7 @@ openswap config path
 openswap config --help          # every key, range, default
 ```
 
-Flags on `openswap auto` override `settings.json` for that process.
+Flags on `openswap auto` override `settings.json` for that process. `openswap config` does not edit extra display or kickoff.
 
 ## `autoswitch.*`
 
@@ -56,12 +57,13 @@ Changed from Settings in the popover (and Advanced):
 - 5-hour kickoff on/off and time
 - Optional `✻` in the title (off by default)
 
-## Other files in the backup directory
+## Other files in that directory
 
 | File | Role |
 | --- | --- |
-| `autoswitch_state.json` | Last switch, cooldown, quarantines; delete to reset |
 | `sequence.json` | Slot order |
 | `openswap.log` | Switch history (More → Switch history) |
 | `sessions/` | Isolated profiles for idle-slot 5-hour kickoff |
+| `widget-snapshot.json` | Extra → Desktop widget |
+
 Credentials live in the macOS Keychain, not in that folder.
