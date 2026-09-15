@@ -5,8 +5,8 @@ The extra is a small title in the macOS menu bar. Click it for a popover with us
 ## Install and keep it running
 
 ```bash
-uv tool install --editable '.[menubar]'   # from this clone
-openswap menubar --install-service           # now, and at every login
+openswap setup                       # save the current login, start the extra now and at every login (the installer ran this)
+openswap menubar --install-service   # start at login without saving an account
 openswap menubar --service-status
 openswap menubar --uninstall-service
 ```

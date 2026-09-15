@@ -38,10 +38,7 @@ Usage numbers come from Anthropic’s 5-hour session window and 7-day weekly win
 ## Install (short)
 
 ```bash
-git clone https://github.com/mar3co/openswap.git
-cd openswap
-uv tool install --editable '.[menubar]'
-openswap add
+curl -fsSL https://raw.githubusercontent.com/mar3co/openswap/main/install.sh | bash
 ```
 
-Details and upgrades: [Getting started](Getting-Started). OpenSwap ships for macOS.
+That saves the account you are logged into and puts the extra in your menu bar. Details and upgrades: [Getting started](Getting-Started). OpenSwap ships for macOS.

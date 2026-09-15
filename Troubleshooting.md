@@ -67,6 +67,8 @@ See [Auto-switch](Auto-Switch).
 openswap widget --uninstall
 openswap menubar --uninstall-service
 openswap purge
+uv tool uninstall openswap
+rm -rf ~/.openswap
 ```
 
 That deletes backups and settings. Claude Code itself stays logged in.

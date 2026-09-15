@@ -25,6 +25,7 @@ openswap widget --uninstall
 openswap menubar --uninstall-service
 openswap purge
 uv tool uninstall openswap
+rm -rf ~/.openswap
 ```
 
 `openswap purge` removes all OpenSwap data (backups, settings, sessions). It does not log you out of Claude Code.

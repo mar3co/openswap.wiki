@@ -21,10 +21,11 @@ openswap unclaimed [--purge ID]     list or drop stashed credentials
 openswap export <path>              export accounts
 openswap import <path>              import accounts
 openswap menubar                    macOS extra (foreground)
+openswap setup                      save the current login and start the extra at login
 openswap menubar --install-service  keep the extra running at login
 openswap widget --install           macOS Desktop / Notification Center widget
 openswap statusline --install       wrap Claude Code status line (opt-in)
-openswap upgrade                    update this git checkout (not PyPI)
+openswap upgrade                    update the git checkout (not PyPI)
 openswap purge                      remove all OpenSwap data
 openswap help
 ```
