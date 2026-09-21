@@ -14,6 +14,14 @@ openswap statusline --install
 
 That writes `statusLine` in `~/.claude/settings.json`. It does not change your Claude login.
 
+## Codex label
+
+```bash
+openswap statusline --codex
+```
+
+Prints the live Codex account label (from `auth.json` and the Codex roster). It does **not** wrap Codex `config.toml`; Codex TUI has no command hook.
+
 ## Turn it off
 
 ```bash

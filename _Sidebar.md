@@ -7,6 +7,7 @@
 
 **macOS**
 - [Menu bar](Menu-Bar)
+- [ChatGPT](ChatGPT)
 - [Desktop widget](Desktop-Widget)
 - [5-hour kickoff](Five-Hour-Kickoff)
 

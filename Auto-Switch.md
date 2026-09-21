@@ -1,6 +1,6 @@
 # Auto-switch
 
-OpenSwap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings.
+OpenSwap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings. Codex CLI has its own rotation, gated by `autoswitch.codexEnabled` (default on). ChatGPT suggestions are a third mode: they only propose a restart you confirm. [ChatGPT](ChatGPT).
 
 ## Turn it on
 
@@ -13,13 +13,13 @@ openswap auto --dry-run
 openswap auto --strategy consume-first
 ```
 
-From the extra: Settings → **Auto-switch accounts**.
+From the extra: Settings → **Automation** → **Auto-switch Claude accounts**.
 
 The extra at login with auto-switch on is the usual “leave it running” setup on macOS. You do not also need an `openswap auto` terminal.
 
 ## Strategies
 
-Set with `openswap auto --strategy …`, `openswap config set autoswitch.strategy …`, or Settings → Auto-switch strategy.
+Set with `openswap auto --strategy …`, `openswap config set autoswitch.strategy …`, or Settings → **Automation** → **Choose the next account by**.
 
 | Strategy | When it moves | Who it picks |
 | --- | --- | --- |
@@ -43,10 +43,13 @@ Defaults:
 | `autoswitch.cooldownSeconds` | 300 | Minimum seconds between proactive switches |
 | `autoswitch.hysteresisPct` | 10 | Target must beat the active account by this many percent |
 | `autoswitch.intervalSeconds` | 60 | CLI poll interval |
+| `autoswitch.codexEnabled` | true | Rotate Codex CLI accounts alongside Claude |
 
 A candidate must itself sit **below** the threshold (never land somewhere that would fire again next tick). Two accounts hovering at the line will not ping-pong.
 
-A manual pick from the extra (clicking a card, Rotate, or Best) starts that same cooldown. consume-first will not undo your pick for five minutes. An account at 100% still fails over immediately.
+A manual pick from the extra (clicking a Claude card, Rotate, or Best) starts that same cooldown. consume-first will not undo your pick for five minutes. An account at 100% still fails over immediately.
+
+ChatGPT suggestions and live Codex CLI rotation cannot both be on. Turn off **Suggest ChatGPT account switches** to auto-rotate Codex CLI.
 
 ## Per-model weekly limits
 
@@ -68,6 +71,7 @@ Names are Anthropic `display_name`s, case-insensitive. They appear as extra rows
 - A dead refresh token quarantines that slot until you log in and `openswap add --slot N`, or import a known-good backup.
 - API-key accounts are skipped unless `autoswitch.includeApiKeyAccounts` is true.
 - Disabled accounts (`openswap disable`) are out of rotation.
+- ChatGPT desktop restarts are never unattended. [ChatGPT](ChatGPT).
 
 ## Cron / `--once`
 
@@ -85,6 +89,6 @@ Exit codes: `0` switched, `1` error, `2` nothing to do, `3` blocked (no viable t
 | --- | --- |
 | `settings.json` | `autoswitch.*` policy (CLI and extra). `openswap config` |
 | `autoswitch_state.json` | cooldown, last switch, quarantines; delete to reset |
-| `menubar_settings.json` | extra-only: auto on/off, title, kickoff |
+| `menubar_settings.json` | extra-only: Claude/ChatGPT/Codex toggles, title, kickoff |
 
 See [Configuration](Configuration).

@@ -5,7 +5,7 @@ Three JSON files in the OpenSwap directory. You rarely need to edit them by hand
 | File | Who uses it | What it holds |
 | --- | --- | --- |
 | `settings.json` | CLI and extra | Shared policy: `autoswitch.*` and CLI `ui.theme`. Edit with `openswap config` |
-| `menubar_settings.json` | Extra only | Title, refresh, auto on/off, kickoff, asterisk. Edit in popover Settings |
+| `menubar_settings.json` | Extra only | Title, refresh, Claude/ChatGPT/Codex toggles, kickoff. Edit in popover Settings |
 | `autoswitch_state.json` | Engine | Cooldown, last switch, quarantines. Delete this file to reset |
 
 On macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder. Widget layout is per-widget in Edit Widget, not these files.
@@ -34,6 +34,7 @@ Flags on `openswap auto` override `settings.json` for that process. `openswap co
 | `autoswitch.model` | (unset) | `Fable`, `Fable,Opus`, or `all` |
 | `autoswitch.includeApiKeyAccounts` | false | Allow rotating onto `sk-ant-api…` slots |
 | `autoswitch.unhealthyTicks` | 3 | Consecutive failed polls before unhealthy |
+| `autoswitch.codexEnabled` | true | Rotate Codex CLI accounts with Claude. Extra: **Auto-switch Codex CLI accounts** |
 
 See [Auto-switch](Auto-Switch).
 
@@ -47,23 +48,29 @@ openswap config set ui.theme dark
 
 ## Extra display (`menubar_settings.json`)
 
-Changed from Settings in the popover (and Advanced):
+Changed from Settings in the popover (**General** and **Automation**):
 
+- Menu bar **Show**: Claude, ChatGPT, Both, or Logo only
 - Account name in the title
 - Title percentages (`off` / 5h / 7d / both)
-- Model limits in the title
+- Claude model limits in the title
 - Refresh interval (30s / 60s / 5 min)
-- Auto-switch on/off (policy still comes from `settings.json`)
+- Confirm before switching
+- **Auto-switch Claude accounts**
+- **Enable ChatGPT switching** (default off) and **Suggest ChatGPT account switches**
+- **Auto-switch Codex CLI accounts**
 - 5-hour kickoff on/off and time
-- Optional `✻` in the title (off by default)
+
+There is no asterisk setting and no Advanced section. ChatGPT switching details: [ChatGPT](ChatGPT).
 
 ## Other files in that directory
 
 | File | Role |
 | --- | --- |
-| `sequence.json` | Slot order |
+| `sequence.json` | Claude slot order |
+| `codex/` | Codex roster, slot homes, usage cache |
 | `openswap.log` | Switch history (More → Switch history) |
 | `sessions/` | Isolated profiles for idle-slot 5-hour kickoff |
 | `widget-snapshot.json` | Extra → Desktop widget |
 
-Credentials live in the macOS Keychain, not in that folder.
+Credentials live in the macOS Keychain (Claude) or `codex/slots/<n>/auth.json` (Codex), not as loose tokens in that folder.

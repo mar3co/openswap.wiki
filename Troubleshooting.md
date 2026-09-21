@@ -15,9 +15,13 @@ Logs: `~/Library/Logs/com.opensoft.openswap.menubar.{log,err}`.
 
 The popover follows System Settings → Appearance, not the menu bar wallpaper tint. Restart the extra after changing appearance if it looks stuck.
 
-## Extra has a blank gap on the left
+## Extra shows only the OpenSoft mark
 
-That is the old icon slot. With **Show asterisk in menu bar** off (default), the extra should hug the title. Restart the extra after upgrading.
+Settings → **General** → Menu bar → **Show** may be **Logo only**. Pick Claude, ChatGPT, or Both. There is no asterisk setting.
+
+## ChatGPT card will not switch
+
+Desktop switching is off by default. Settings → **Automation** → **Enable ChatGPT switching**, then wait for **Switch and open ChatGPT** or **Restart ChatGPT**. **This ChatGPT version isn’t supported for switching.** means that app build is not on the allowlist. Details: [ChatGPT](ChatGPT).
 
 ## Widget is empty or missing
 
@@ -50,7 +54,7 @@ Use **consume-first** (soonest weekly reset):
 openswap config set autoswitch.strategy consume-first
 ```
 
-Or Settings → Auto-switch strategy → Soonest weekly reset. Restart the extra (or the `openswap auto` process) so it reloads settings.
+Or Settings → **Automation** → **Choose the next account by** → Burn weekly first. Restart the extra (or the `openswap auto` process) so it reloads settings.
 
 See [Auto-switch](Auto-Switch).
 

@@ -3,11 +3,15 @@
 Move accounts between machines, or keep a file you can restore.
 
 ```bash
-openswap export backup.openswap                 # all accounts
+openswap export backup.openswap                 # all Claude accounts
 openswap export backup.openswap --account 2     # one slot
 openswap export backup.openswap --full          # include full ~/.claude.json (same Mac)
 openswap import backup.openswap                 # skip slots that already exist
 openswap import backup.openswap --force         # overwrite
+
+openswap codex export backup.codex.json         # Codex auth.json envelopes
+openswap codex import backup.codex.json
+openswap codex import backup.codex.json --force
 ```
 
 The export is plaintext JSON. By default it carries each account’s own login only. Machine-shared MCP/plugin OAuth and the device token stay on the source Mac. `--full` keeps everything, for same-machine backups.

@@ -2,7 +2,7 @@
 
 A widget for Notification Center and the Desktop. Small: up to two accounts with the most remaining, not locked to whoever is active. Medium: up to three accounts. Large: up to six. Extra large: up to ten.
 
-OpenSwap ships a small signed host app (`OpenSwap.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/OpenSwap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). A signed-out card is repaired the same way as in the extra, not switched onto a dead backup. Disabled accounts are not tappable.
+OpenSwap ships a small signed host app (`OpenSwap.app`) plus an extension. The menu bar extra writes `~/Library/Application Support/OpenSwap/widget-snapshot.json` and asks the host to reload. Tap an account on the widget to switch (the extra must be running). That is a CLI switch, not a ChatGPT desktop restart. A signed-out Claude card is repaired the same way as in the extra, not switched onto a dead backup. Disabled accounts are not tappable. Combined remaining counts Claude cards only.
 
 Right-click the widget and choose Edit Widget:
 
