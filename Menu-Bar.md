@@ -29,7 +29,7 @@ launchctl kickstart -k "gui/$(id -u)/com.opensoft.openswap.menubar"
 Click the extra. **Claude** and **ChatGPT** tabs filter the cards. Each card shows 5-hour, 7-day, and per-model (Fable, …) rows: bar, percent, time until reset. The title is the alias, or the org name (`personal` when there is no org). The email is the subtitle, so two orgs that share an address stay distinct. ChatGPT bars are **Codex usage**, not ChatGPT message limits.
 
 - Click a **Claude** card to switch. A real switch shows a notification and closes the popover. Clicking the account you are already on just closes it. The restart-Claude-Code sentence appears only when Claude Code (or an IDE lock) is actually running.
-- Click a **ChatGPT** OAuth card for [experimental desktop switching](ChatGPT): confirm, then ChatGPT quits and relaunches. That does not prove which profile ChatGPT loaded.
+- Click a **ChatGPT** OAuth card for [experimental desktop switching](ChatGPT). Switching is off until Settings → **Automation** → **Enable ChatGPT switching**. A click while it is off offers **Enable in Settings**. When it is on, confirm **Switch and open ChatGPT** or **Restart ChatGPT**. That does not prove which profile ChatGPT loaded.
 - If a Claude card says **Signed out**, that account’s token is dead. Last-known usage bars may still show. Clicking it does not switch the dead backup. If Claude Code is already that account (same email and org), the extra captures the new login. If Claude Code is signed in as someone else, it asks before opening login, because that signs the current account out. If nothing is signed in, it opens `claude auth login` in Terminal with that email filled in. After you finish login, click the card again, or wait: the extra captures a matching login on its own.
 - **Auto-switch** is the switch in the top-right. On Claude it runs live rotation. On ChatGPT it only **suggests** a replacement ([Review switch](ChatGPT)); you still confirm before ChatGPT restarts. Consume-first / soonest-5h show a one-line hold reason under the header (why it is staying, or which account it would pick).
 - Rotate and Best stay on the Claude tab. **Settings** opens a page in the same box. **More** is overflow only (Add, rename, disable, remove, history, quit). Neither dismisses the popover.
@@ -63,7 +63,8 @@ The OpenSoft mark is always in the extra. **Logo only** hides the account text w
 Settings → **Automation**:
 
 - **Auto-switch Claude accounts**: run the Claude engine in the extra (no extra `openswap auto` terminal).
-- **Suggest ChatGPT account switches**: pick a replacement from Codex quota; you still confirm every ChatGPT restart. Cannot run with live Codex CLI rotation. See [ChatGPT](ChatGPT).
+- **Enable ChatGPT switching**: allow experimental ChatGPT desktop restarts (off by default). See [ChatGPT](ChatGPT).
+- **Suggest ChatGPT account switches**: pick a replacement from Codex quota; you still confirm every restart. Disabled until switching is on. Cannot run with live Codex CLI rotation.
 - **Auto-switch Codex CLI accounts**: `autoswitch.codexEnabled` (default on). Shown when Claude auto-switch is on.
 - **Switch at** and **Choose the next account by**: shared policy, only while Claude auto-switch or ChatGPT suggestions are on. Threshold is 80 / 90 / 95 / 98%. Strategy is Most quota left (`best`), Burn weekly first (`consume-first`), or Burn 5-hour first (`soonest-5h`).
 - **Start available 5-hour windows**: [kickoff](Five-Hour-Kickoff). Only accounts that report a 5-hour limit are pinged.

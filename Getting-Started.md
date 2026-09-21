@@ -75,7 +75,7 @@ openswap switch --strategy best # most quota left
 openswap codex switch 2
 ```
 
-You usually do not need to restart Claude Code. macOS Keychain is cached for about 30 seconds; restart Claude Code (or the VS Code extension tab) only if you want the new account instantly. ChatGPT desktop switching is a confirmed restart: [ChatGPT](ChatGPT).
+You usually do not need to restart Claude Code. macOS Keychain is cached for about 30 seconds; restart Claude Code (or the VS Code extension tab) only if you want the new account instantly. ChatGPT desktop switching stays off until you enable it, then it is a confirmed restart: [ChatGPT](ChatGPT).
 
 ## Auto-rotate
 

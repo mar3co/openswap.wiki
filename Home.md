@@ -39,7 +39,7 @@ Codex CLI    ←  live auth.json (~/.codex)
                  └── extra ChatGPT tab       same accounts; usage is Codex quota
 ```
 
-Claude and Codex are separate rotations: they never pool. ChatGPT desktop switching is experimental: you confirm, then ChatGPT quits and relaunches. It does not prove which profile ChatGPT loaded. [ChatGPT](ChatGPT).
+Claude and Codex are separate rotations: they never pool. ChatGPT desktop switching is experimental and off until you turn on **Enable ChatGPT switching**. You confirm, then ChatGPT quits and relaunches. It does not prove which profile ChatGPT loaded. [ChatGPT](ChatGPT).
 
 Usage numbers come from each provider’s 5-hour session window and 7-day weekly window (plus per-model weekly limits such as Fable, when present). Auto-switch and the extra share the same `autoswitch.*` settings.
 

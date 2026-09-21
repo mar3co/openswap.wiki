@@ -21,7 +21,9 @@ Settings → **General** → Menu bar → **Show** may be **Logo only**. Pick Cl
 
 ## ChatGPT card will not switch
 
-Desktop switching is experimental and confirmed. Finish Chat, Work, and Codex work, then confirm the restart dialog. API-key cards cannot switch the app. An unsupported ChatGPT.app build is refused. Details: [ChatGPT](ChatGPT).
+Desktop switching is off by default. Settings → **Automation** → **Enable ChatGPT switching**, then wait for **Switch and open ChatGPT** or **Restart ChatGPT**. A click before that offers **Enable in Settings**.
+
+**This ChatGPT build isn’t compatible with switching** means that build failed the compatibility check. **ChatGPT couldn’t be verified** means the signature check failed. API-key cards cannot switch the app. Details: [ChatGPT](ChatGPT).
 
 ## Widget is empty or missing
 

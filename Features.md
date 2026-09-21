@@ -37,7 +37,7 @@ Guides: [Getting started](Getting-Started) · [Accounts](Accounts) · [Auto-swit
 | Notifications | System | Switch, quarantine, exhausted, kickoff |
 | Remember position | Cmd-drag | Position is remembered |
 | Start at login | `openswap menubar --install-service` | Starts at login, not a Dock app |
-| ChatGPT desktop switch | [ChatGPT](ChatGPT) | Experimental confirmed restart; unattended rotation is not implemented |
+| ChatGPT desktop switch | [ChatGPT](ChatGPT) | Experimental, off until **Enable ChatGPT switching**; you confirm every restart |
 
 Guide: [Menu bar](Menu-Bar)
 
