@@ -57,7 +57,7 @@ Changed from Settings in the popover (**General** and **Automation**):
 - Refresh interval (30s / 60s / 5 min)
 - Confirm before switching
 - **Auto-switch Claude accounts**
-- **Enable ChatGPT switching** (default off) and **Suggest ChatGPT account switches**
+- **Suggest ChatGPT account switches** (default off; you still confirm every ChatGPT restart)
 - **Auto-switch Codex CLI accounts**
 - 5-hour kickoff on/off and time
 

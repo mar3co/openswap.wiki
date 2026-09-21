@@ -2,30 +2,15 @@
 
 The extra’s **ChatGPT** tab lists the same accounts as Codex CLI. Usage bars are **Codex usage**, not ChatGPT message limits. Switching the ChatGPT app is experimental: OpenSwap quits ChatGPT, swaps the shared login, and relaunches it. You must check Chat, Work, and Codex yourself. Unattended desktop rotation is not implemented.
 
-## Turn switching on
+## Switch
 
-Desktop switching is **off by default**.
+Click an OAuth account on the ChatGPT tab. Confirm that work is idle and that ChatGPT may quit and relaunch. API-key cards are CLI-only and cannot start a desktop switch.
 
-1. Settings → **Automation** → **Enable ChatGPT switching**
-2. Open the **ChatGPT** tab and wait until the extra is ready
-3. Click an OAuth account and confirm
-
-While switching is off, a click offers **Enable in Settings**. Cards stay visible; add, disable, and remove still work.
-
-| Status | Meaning |
-| --- | --- |
-| **Checking ChatGPT…** | Probe in progress |
-| **ChatGPT isn’t installed.** | No allowlisted app |
-| **This ChatGPT version isn’t supported for switching.** | Build is not on the allowlist |
-| **ChatGPT couldn’t be verified.** | Signature check failed |
-| **Switch and open ChatGPT** | App is stopped; confirm to switch and launch |
-| **Restart ChatGPT** | App is running; confirm to quit, switch, and relaunch |
-
-Only the exact allowlisted ChatGPT.app build is supported. After a restart, check the profile in ChatGPT. OpenSwap does not verify which account the app actually loaded.
+Only the exact allowlisted ChatGPT.app build is supported. An unsupported version is refused. After ChatGPT reopens, check its profile menu and start a new Chat, Work, and Codex task. OpenSwap does not verify which account the app actually loaded.
 
 ## Suggest a switch
 
-**Suggest ChatGPT account switches** (the ChatGPT tab Auto-switch) is a separate setting. It stays disabled until switching is on. When both are on, OpenSwap picks a replacement from Codex quota, then **Review switch** — you still confirm before ChatGPT restarts.
+Settings → **Automation** → **Suggest ChatGPT account switches** (also the ChatGPT tab Auto-switch). Default off. It picks a replacement from Codex quota, then **Review switch** — you still confirm before ChatGPT restarts.
 
 That mode cannot run with live Codex CLI rotation. Turn suggestions off to auto-rotate Codex CLI.
 

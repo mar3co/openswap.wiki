@@ -1,6 +1,6 @@
 # Auto-switch
 
-OpenSwap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings. Codex CLI has its own rotation, gated by `autoswitch.codexEnabled` (default on). ChatGPT suggestions are a third mode: they only propose a restart you confirm. [ChatGPT](ChatGPT).
+OpenSwap can watch usage and change the default Claude Code login before you hit a rate limit. The CLI (`openswap auto`) and the macOS extra share the same engine, state file, and `autoswitch.*` settings. Codex CLI has its own rotation, gated by `autoswitch.codexEnabled` (default on). ChatGPT suggestions only propose a restart you confirm. [ChatGPT](ChatGPT).
 
 ## Turn it on
 
