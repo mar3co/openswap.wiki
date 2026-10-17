@@ -8,6 +8,8 @@ Switching still happens in the extra or with `openswap switch`. The status line 
 
 ## Turn it on
 
+In the setup window’s extras, or Settings › General › This Mac › **Claude Code status line**. From a terminal:
+
 ```bash
 openswap statusline --install
 ```
@@ -24,6 +26,8 @@ Prints the live Codex account label (from `auth.json` and the Codex roster). It 
 
 ## Turn it off
 
+The same switch, or:
+
 ```bash
 openswap statusline --uninstall
 ```
@@ -34,4 +38,5 @@ Restores the command you had before, or removes the status line if OpenSwap crea
 
 - Install once, then start a new Claude Code session (or wait for the next status-line refresh)
 - The live login must be a saved OpenSwap account (`openswap list`)
+- The switch shows off with a hint when the hook runs another copy of OpenSwap (such as an old uv install); turn it on to point it at this one
 - Two orgs on the same email need aliases or org names so the line stays readable

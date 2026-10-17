@@ -10,6 +10,7 @@
 - [ChatGPT](ChatGPT)
 - [Desktop widget](Desktop-Widget)
 - [5-hour kickoff](Five-Hour-Kickoff)
+- [Remote tasks](Remote-Tasks)
 
 **Reference**
 - [Configuration](Configuration)
@@ -17,3 +18,4 @@
 - [Backup](Backup)
 - [Troubleshooting](Troubleshooting)
 - [CLI reference](CLI-Reference)
+- [What's new](https://github.com/mar3co/openswap/blob/main/CHANGELOG.md)

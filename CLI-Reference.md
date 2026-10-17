@@ -1,5 +1,7 @@
 # CLI reference
 
+The cask puts `openswap` on your PATH. A DMG install has no command until you link it (see [Getting started](Getting-Started#install)).
+
 ```text
 openswap list                       list managed accounts
 openswap status                     show current account
@@ -7,6 +9,7 @@ openswap switch                     rotate to the next account
 openswap switch <num|email|alias>   switch to a specific account
 openswap add                        add the current account
 openswap add-token [TOKEN|-]        register an API key or setup-token
+openswap add-token KEY --for <n>    link an API key to account n as its API credit
 openswap remove <num|email>         remove an account
 openswap disable <num|email>        hold an account out of auto-rotation
 openswap enable <num|email>         return a disabled account to rotation
@@ -26,8 +29,10 @@ openswap menubar --install-service  keep the extra running at login
 openswap widget --install           macOS Desktop / Notification Center widget
 openswap statusline --install       wrap Claude Code status line (opt-in)
 openswap statusline --codex         paint the live Codex account label (no config.toml wrap)
-openswap upgrade                    update the git checkout (not PyPI)
+openswap upgrade                    the cask: prints brew upgrade --cask openswap; a source install: pull and reinstall
+openswap uninstall [--zap]          remove OpenSwap from this Mac (--zap: and its saved accounts, settings and logs)
 openswap purge                      remove all OpenSwap data
+openswap --version
 openswap help
 ```
 
@@ -44,6 +49,27 @@ openswap codex desktop recover --confirm-restart --confirm-idle
 
 `codex desktop` is experimental ChatGPT quit/switch/relaunch. [ChatGPT](ChatGPT).
 
+### Remote tasks
+
+```text
+openswap worker connect [url]       pair this Mac by approving it in your browser (or reconnect an expired key)
+openswap worker pair <url> <code>   pair with the command OpenTag shows
+openswap worker setup               guided setup: the worker, the account and the folders
+openswap worker status              the worker, the service link and the running task
+openswap worker enable|disable      start or stop the worker
+openswap worker account [slot]      list the accounts, or pin the one tasks run on
+openswap worker workspace           the folders tasks work in or read
+openswap worker worktrees           list the tasks' worktrees, or prune finished ones
+openswap worker live-check          run a few short real tasks and record the evidence
+openswap worker live status         whether live tasks are on
+openswap worker permissions         this Mac's limit on what tasks may do
+openswap worker origins             where tasks may come from
+openswap worker stop|pause          stop the running task, or stop taking new ones
+openswap worker unpair              forget the pairing
+```
+
+`openswap worker --help` lists every one. Guide: [Remote tasks](Remote-Tasks).
+
 Aliases: `ls` = `list`, `rm` = `remove`.
 
 Original flag spellings (`openswap --switch`, `openswap --list`, …) still work.
@@ -58,6 +84,7 @@ openswap list --json
 openswap add --slot 3
 openswap add --alias work
 openswap add-token sk-ant-oat01-... --email you@example.com
+openswap add-token sk-ant-api03-... --for 1
 openswap auto --once --json
 openswap auto --strategy consume-first
 openswap auto --model Fable
@@ -67,6 +94,7 @@ openswap menubar --service-status
 openswap widget --status
 openswap widget --uninstall
 openswap statusline --uninstall
+openswap uninstall --zap
 ```
 
 ## JSON

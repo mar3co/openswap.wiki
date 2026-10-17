@@ -64,12 +64,20 @@ openswap config set autoswitch.model all
 
 Names are Anthropic `display_name`s, case-insensitive. They appear as extra rows in `openswap list` and in the popover.
 
+## API credit as the last resort
+
+An API key [linked to a subscription](Accounts#api-credit-fallback) (`openswap add-token … --for N`) is used only when every subscription is at its limit (or none is in rotation). A proactive or consume-first move never lands on a key. While Claude Code runs on the key, auto-switch watches for a subscription to drop back below the threshold and moves you back to it; the popover says **Holding on API credit** meanwhile.
+
+A key marked **API key revoked or invalid**, **API key out of credit** or **API key at its spend limit** is never a target. If auto-switch put you on it and it stops working, it moves you off at once, like an account at its limit; when nowhere has room it holds and says why.
+
+Claude Code on a key spends credit bought in the Claude Console, not the API credit included with Max and Team. OpenSwap does not cap that spend; set a spend limit on the key’s Console workspace.
+
 ## Safety
 
 - Switches take the same credential locks Claude Code uses, so a swap never collides with a token refresh.
 - Failed usage fetches keep the last-known numbers and back off. An expired token on an idle machine makes the engine **hold**, not fail over (Claude Code refreshes on your next message).
 - A dead refresh token quarantines that slot until you log in and `openswap add --slot N`, or import a known-good backup.
-- API-key accounts are skipped unless `autoswitch.includeApiKeyAccounts` is true.
+- API-key accounts are a last resort only: linked with `--for`, or unlinked with `autoswitch.includeApiKeyAccounts` on.
 - Disabled accounts (`openswap disable`) are out of rotation.
 - ChatGPT desktop restarts are never unattended. [ChatGPT](ChatGPT).
 

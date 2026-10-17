@@ -24,12 +24,11 @@ A plain `openswap import backup.openswap` replaces slots whose refresh token is 
 
 ## Uninstall
 
+Export first if you might come back, then:
+
 ```bash
-openswap widget --uninstall
-openswap menubar --uninstall-service
-openswap purge
-uv tool uninstall openswap
-rm -rf ~/.openswap
+openswap uninstall          # keeps saved accounts
+openswap uninstall --zap    # also deletes saved accounts, settings and logs
 ```
 
-`openswap purge` removes all OpenSwap data (backups, settings, sessions). It does not log you out of Claude Code.
+`openswap purge` removes all OpenSwap data (backups, settings, sessions) but leaves the app. Neither logs you out of Claude Code. More: [Getting started](Getting-Started#uninstall).

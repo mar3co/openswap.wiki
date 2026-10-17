@@ -1,13 +1,13 @@
 # ChatGPT (experimental)
 
-The extra’s **ChatGPT** tab lists the same accounts as Codex CLI. Usage bars are **Codex usage**, not ChatGPT message limits. Switching the ChatGPT app is experimental: OpenSwap quits ChatGPT, swaps the shared login, and relaunches it. You must check Chat, Work, and Codex yourself. Unattended desktop rotation is not implemented.
+The extra’s second tab lists the same accounts as Codex CLI. It is called **Codex** until you turn on desktop switching; a click there switches Codex CLI. With switching on it is the **ChatGPT** tab described here. Usage bars are **Codex usage**, not ChatGPT message limits. Switching the ChatGPT app is experimental: OpenSwap quits ChatGPT, swaps the shared login, and relaunches it. You must check Chat, Work, and Codex yourself. Unattended desktop rotation is not implemented.
 
 ## Turn switching on
 
 Desktop switching is **off by default**.
 
 1. Settings → **Automation** → **Enable ChatGPT switching**
-2. Open the **ChatGPT** tab and wait until the extra is ready
+2. Open the **ChatGPT** tab (it was the Codex tab) and wait until the extra is ready
 3. Click an OAuth account and confirm
 
 While switching is off, a click offers **Enable in Settings**. Cards stay visible; add, disable, and remove still work. API-key cards are CLI-only and cannot start a desktop switch.
@@ -35,7 +35,7 @@ That mode cannot run with live Codex CLI rotation. Turn suggestions off to auto-
 
 ## Add an account
 
-**ChatGPT → Add account**, or **Sign in with ChatGPT** on an empty tab. Sign in through your browser, review the account, then **Save account**. That session is separate: it does not log out or replace your current login. **Copy link** uses another browser profile; **Use a code** is device sign-in where enabled. **Save current login** captures an existing Codex login.
+**Add account** on the Codex / ChatGPT tab, or **Sign in with ChatGPT** on an empty tab. Sign in through your browser, review the account, then **Save account**. That session is separate: it does not log out or replace your current login. **Copy link** uses another browser profile; **Use a code** is device sign-in where enabled. **Save current login** captures an existing Codex login.
 
 New accounts are enabled when saved. They can be suggested for a confirmed ChatGPT restart, or used by Codex CLI auto-switch — not both at once.
 

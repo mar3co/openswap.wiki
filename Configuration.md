@@ -5,7 +5,7 @@ Three JSON files in the OpenSwap directory. You rarely need to edit them by hand
 | File | Who uses it | What it holds |
 | --- | --- | --- |
 | `settings.json` | CLI and extra | Shared policy: `autoswitch.*` and CLI `ui.theme`. Edit with `openswap config` |
-| `menubar_settings.json` | Extra only | Title, refresh, Claude/ChatGPT/Codex toggles, kickoff. Edit in popover Settings |
+| `menubar_settings.json` | Extra only | Title, refresh, Claude/ChatGPT/Codex toggles, kickoff, whether setup finished. Edit in popover Settings |
 | `autoswitch_state.json` | Engine | Cooldown, last switch, quarantines. Delete this file to reset |
 
 On macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder. Widget layout is per-widget in Edit Widget, not these files.
@@ -32,7 +32,7 @@ Flags on `openswap auto` override `settings.json` for that process. `openswap co
 | `autoswitch.cooldownSeconds` | 300 | Minimum gap between proactive switches (a card click in the extra starts this clock too) |
 | `autoswitch.hysteresisPct` | 10 | Target must beat the active account by this many percent |
 | `autoswitch.model` | (unset) | `Fable`, `Fable,Opus`, or `all` |
-| `autoswitch.includeApiKeyAccounts` | false | Allow rotating onto `sk-ant-api…` slots |
+| `autoswitch.includeApiKeyAccounts` | false | Let unlinked `sk-ant-api…` slots be a last resort too (a key linked with `add-token --for` is one already). Never a proactive target |
 | `autoswitch.unhealthyTicks` | 3 | Consecutive failed polls before unhealthy |
 | `autoswitch.codexEnabled` | true | Rotate Codex CLI accounts with Claude. Extra: **Auto-switch Codex CLI accounts** |
 
@@ -61,6 +61,8 @@ Changed from Settings in the popover (**General** and **Automation**):
 - **Auto-switch Codex CLI accounts**
 - 5-hour kickoff on/off and time
 
+**Open at login** and the **Claude Code status line** (Settings › General › This Mac) are not stored here: they are on when the login item and the status line hook are.
+
 There is no asterisk setting and no Advanced section. ChatGPT switching details: [ChatGPT](ChatGPT).
 
 ## Other files in that directory
@@ -72,5 +74,6 @@ There is no asterisk setting and no Advanced section. ChatGPT switching details:
 | `openswap.log` | Switch history (More → Switch history) |
 | `sessions/` | Isolated profiles for idle-slot 5-hour kickoff |
 | `widget-snapshot.json` | Extra → Desktop widget |
+| `cache/api_key_health.json` | Last check of each API key (revoked, out of credit, at its spend limit) |
 
 Credentials live in the macOS Keychain (Claude) or `codex/slots/<n>/auth.json` (Codex), not as loose tokens in that folder.
