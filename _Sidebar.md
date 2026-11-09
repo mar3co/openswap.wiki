@@ -10,6 +10,7 @@
 - [ChatGPT](ChatGPT)
 - [Desktop widget](Desktop-Widget)
 - [5-hour kickoff](Five-Hour-Kickoff)
+- [Reset events](Reset-Events)
 - [Remote tasks](Remote-Tasks)
 
 **Reference**

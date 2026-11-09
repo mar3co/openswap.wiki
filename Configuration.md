@@ -1,12 +1,13 @@
 # Configuration
 
-Three JSON files in the OpenSwap directory. You rarely need to edit them by hand.
+A few JSON files in the OpenSwap directory. You rarely need to edit them by hand.
 
 | File | Who uses it | What it holds |
 | --- | --- | --- |
 | `settings.json` | CLI and extra | Shared policy: `autoswitch.*` and CLI `ui.theme`. Edit with `openswap config` |
 | `menubar_settings.json` | Extra only | Title, refresh, Claude/ChatGPT/Codex toggles, kickoff, whether setup finished. Edit in popover Settings |
 | `autoswitch_state.json` | Engine | Cooldown, last switch, quarantines. Delete this file to reset |
+| `reset_events.json` | CLI and extra | [Reset events](Reset-Events) destinations and filters. Edit with `openswap events` (webhook secrets are in Keychain). `reset_events_state.json` next to it remembers what already fired |
 
 On macOS: `~/Library/Application Support/OpenSwap/` (first run moves `~/.claude-swap-backup` here). Credentials are in Keychain, not that folder. Widget layout is per-widget in Edit Widget, not these files.
 

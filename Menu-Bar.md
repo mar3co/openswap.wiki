@@ -84,8 +84,9 @@ The OpenSoft mark is always in the extra. **Logo only** hides the account text w
 - **Auto-switch Codex CLI accounts**: `autoswitch.codexEnabled` (default on). Shown when Claude auto-switch is on.
 - **Switch at** and **Choose the next account by**: shared policy, only while Claude auto-switch or ChatGPT suggestions are on. Threshold is 80 / 90 / 95 / 98%. Strategy is Most quota left (`best`), Burn weekly first (`consume-first`), or Burn 5-hour first (`soonest-5h`).
 - **Start available 5-hour windows**: [kickoff](Five-Hour-Kickoff). Only accounts that report a 5-hour limit are pinged.
+- **Reset events** → **Notify on this Mac**: a banner when a window starts, is about to end with quota left, or resets. The line below it counts your webhooks and says when a delivery failed. See [Reset events](Reset-Events).
 
-Policy lives in `settings.json` (`openswap config`) and is shared with the CLI. The on/off toggles, title, and kickoff live in `menubar_settings.json`. See [Auto-switch](Auto-Switch) and [Configuration](Configuration).
+Policy lives in `settings.json` (`openswap config`) and is shared with the CLI. The on/off toggles, title, and kickoff live in `menubar_settings.json`, except the reset events toggle, which lives in `reset_events.json`. See [Auto-switch](Auto-Switch) and [Configuration](Configuration).
 
 ### Remote
 
@@ -93,7 +94,7 @@ Policy lives in `settings.json` (`openswap config`) and is shared with the CLI. 
 
 ## Notifications
 
-Switches, quarantines, all-accounts-exhausted, and kickoff results show as macOS notifications. Clicking the extra still opens the popover, not a menu. After an experimental ChatGPT restart, a silent **ChatGPT reopened** notification asks you to check the profile.
+Switches, quarantines, all-accounts-exhausted, kickoff results and, once you turn them on, [reset events](Reset-Events) show as macOS notifications. Clicking the extra still opens the popover, not a menu. After an experimental ChatGPT restart, a silent **ChatGPT reopened** notification asks you to check the profile.
 
 ## Uninstall
 

@@ -49,6 +49,18 @@ openswap codex desktop recover --confirm-restart --confirm-idle
 
 `codex desktop` is experimental ChatGPT quit/switch/relaunch. [ChatGPT](ChatGPT).
 
+### Reset events
+
+```text
+openswap events                     list destinations, filters and last errors
+openswap events add-webhook <url>   add a signed webhook (prints its secret once)
+openswap events set <id>            change a filter, or --enable / --disable
+openswap events test <id>           send a sample event to a webhook
+openswap events remove <id>         delete a webhook and its secret
+```
+
+Guide: [Reset events](Reset-Events).
+
 ### Remote tasks
 
 ```text

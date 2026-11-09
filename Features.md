@@ -1,6 +1,6 @@
 # Features
 
-What OpenSwap does today: the app, CLI, menu bar extra, Desktop widget, 5-hour kickoff, and Remote tasks. OpenSwap is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap). What changed in each release: [CHANGELOG](https://github.com/mar3co/openswap/blob/main/CHANGELOG.md).
+What OpenSwap does today: the app, CLI, menu bar extra, Desktop widget, 5-hour kickoff, reset events, and Remote tasks. OpenSwap is a standalone MIT descendant of [claude-swap](https://github.com/realiti4/claude-swap). What changed in each release: [CHANGELOG](https://github.com/mar3co/openswap/blob/main/CHANGELOG.md).
 
 ## The app
 
@@ -51,7 +51,7 @@ Guides: [Accounts](Accounts) · [Auto-switch](Auto-Switch) · [CLI reference](CL
 | Menu-bar **Show** | Settings → General | Claude, ChatGPT, Both, or Logo only. The OpenSoft mark stays visible |
 | Title: name, 5h, 7d, model limits | Settings → General | Model limits appear only when Claude is included |
 | Strategy picker | Settings → Automation | Most quota left / Burn weekly first / Burn 5-hour first |
-| Notifications | System | Switch, quarantine, exhausted, kickoff |
+| Notifications | System | Switch, quarantine, exhausted, kickoff, reset events (opt-in) |
 | Remember position | Cmd-drag | Position is remembered |
 | ChatGPT desktop switch | [ChatGPT](ChatGPT) | Experimental, off until **Enable ChatGPT switching**; you confirm every restart |
 
@@ -81,6 +81,17 @@ Guide: [Desktop widget](Desktop-Widget)
 | Does not change default login | | Live login pinged in place; Codex idle slots use an isolated home |
 
 The time you set is the **start**, not “9:00 minus 5 hours.” Guide: [5-hour kickoff](Five-Hour-Kickoff)
+
+## Reset events
+
+| Feature | Where | Notes |
+| --- | --- | --- |
+| Window started, ending soon, reset | Per account, 5-hour and weekly | Each fires once, even after a restart |
+| Mac notification | Settings → Automation → Reset events → Notify on this Mac | Off by default |
+| Signed webhooks | `openswap events add-webhook <url>` | HMAC signature; `https://`, or `http://` on this Mac |
+| Per-destination filter | `openswap events set` | Accounts, windows, events, lead time, minimum left |
+
+Guide: [Reset events](Reset-Events)
 
 ## Remote tasks (opt-in)
 
